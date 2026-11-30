@@ -1,9 +1,7 @@
 {
-  "_note": "Update these numbers with each Apex release. The page reads this file; days running is worked out from first_build.",
-  "tools": 162,
+  "_note": "Update these numbers with each Apex release. The page reads tools from here; days running is worked out from first_build.",
+  "tools": 164,
   "systems": 16,
   "first_build": "2026-08-21",
-  "saved_versions": 107,
-  "skills_built": 0,
-  "updated": "2026-10-29"
+  "updated": "2026-11-30"
 }
