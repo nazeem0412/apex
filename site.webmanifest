@@ -1,7 +1,7 @@
 {
-  "name": "Kyro by Apex.OS",
+  "name": "Kyro by Arceon",
   "short_name": "Kyro",
-  "description": "Apex.OS presents Kyro: a private, voice-first AI who lives on your own PC.",
+  "description": "Arceon presents Kyro: a private, voice-first AI who lives on your own PC.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

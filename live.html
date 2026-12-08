@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kyro Live · Apex.OS</title>
+<title>Kyro Live · Arceon</title>
 <meta name="description" content="Kyro Live: seventeen things Kyro does on your real desktop, from throwing him across your screens to holo mail, focus shields, hoverboards and a daily recap card.">
 <meta name="author" content="Nazeem Mohamed">
 <meta name="google-site-verification" content="1N6a6pXKOEnvZiHcJRfrwycGcZPy123isndamWPTtgw" />
@@ -11,16 +11,16 @@
 <meta name="theme-color" content="#04060b">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Kyro by Apex.OS">
+<meta property="og:site_name" content="Kyro by Arceon">
 <meta property="og:url" content="https://apex-os-sync.vercel.app/live">
-<meta property="og:title" content="Kyro Live · Apex.OS">
+<meta property="og:title" content="Kyro Live · Arceon">
 <meta property="og:description" content="Kyro Live: seventeen things Kyro does on your real desktop, from throwing him across your screens to holo mail, focus shields, hoverboards and a daily recap card.">
 <meta property="og:image" content="https://apex-os-sync.vercel.app/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kyro standing in front of his energy core, under the words Apex.OS presents Kyro">
+<meta property="og:image:alt" content="Kyro standing in front of his energy core, under the words Arceon presents Kyro">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Kyro Live · Apex.OS">
+<meta name="twitter:title" content="Kyro Live · Arceon">
 <meta name="twitter:description" content="Kyro Live: seventeen things Kyro does on your real desktop, from throwing him across your screens to holo mail, focus shields, hoverboards and a daily recap card.">
 <meta name="twitter:image" content="https://apex-os-sync.vercel.app/og.jpg">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/kyro.css?v=20261208">
+<link rel="stylesheet" href="/kyro.css?v=20261208b">
 <style>
 .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
 .tabs button { padding: 11px 18px; border-radius: 10px; border: 1px solid var(--line-2); background: rgba(9, 13, 21, .7); font: 500 12.5px/1 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--soft); transition: .2s; }
@@ -58,11 +58,11 @@
 
 /* scene effects */
 @keyframes fling { 0% { transform: translate(-160%, 0) rotate(0); } 35% { transform: translate(-20%, -70px) rotate(300deg); } 60% { transform: translate(60%, -10px) rotate(640deg); } 70%, 100% { transform: translate(-50%, 0) rotate(720deg); } }
-.s-fling .k { animation: fling 3.2s cubic-bezier(.3, .6, .4, 1) infinite; transform-origin: 50% 60%; }
+.ft .s-fling .k { animation: fling 3.2s cubic-bezier(.3, .6, .4, 1) infinite; transform-origin: 50% 60%; }
 @keyframes ride { 0%, 100% { transform: translateX(-80%); } 50% { transform: translateX(-20%); } }
 .s-surf .win { position: absolute; left: 18%; right: 18%; top: 54%; height: 60%; border-radius: 8px; background: rgba(16, 21, 31, .96); border: 1px solid rgba(255, 255, 255, .12); animation: ride 4s ease-in-out infinite; transform: translateX(-50%); left: 50%; width: 64%; }
-.s-surf .k { bottom: auto; top: 8%; height: 46%; animation: ride 4s ease-in-out infinite; }
-.s-aura .k { filter: drop-shadow(0 0 3px var(--amber)) drop-shadow(0 0 14px rgba(255, 159, 28, .8)) drop-shadow(0 0 30px rgba(255, 120, 30, .5)); animation: aura 2.4s ease-in-out infinite; }
+.ft .s-surf .k { bottom: auto; top: 8%; height: 46%; animation: ride 4s ease-in-out infinite; }
+.ft .s-aura .k { filter: drop-shadow(0 0 3px var(--amber)) drop-shadow(0 0 14px rgba(255, 159, 28, .8)) drop-shadow(0 0 30px rgba(255, 120, 30, .5)); animation: aura 2.4s ease-in-out infinite; }
 @keyframes aura { 50% { filter: drop-shadow(0 0 3px var(--cyan)) drop-shadow(0 0 14px rgba(63, 216, 255, .8)) drop-shadow(0 0 30px rgba(63, 216, 255, .4)); } }
 .s-steps .pr { position: absolute; bottom: 12px; width: 14px; height: 6px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 10px var(--amber); animation: fade 2.4s linear infinite; }
 @keyframes fade { 0% { opacity: 0; } 10% { opacity: .9; } 100% { opacity: 0; } }
@@ -76,43 +76,43 @@
 .s-scan .tgt { position: absolute; left: 10%; top: 14%; width: 44%; height: 60%; border-radius: 6px; background: rgba(16, 21, 31, .96); border: 1px solid rgba(255, 255, 255, .12); overflow: hidden; }
 .s-scan .tgt::after { content: ""; position: absolute; left: 0; right: 0; height: 30%; background: linear-gradient(transparent, rgba(63, 216, 255, .5), transparent); border-bottom: 1.5px solid var(--cyan); animation: scan 2s linear infinite; }
 @keyframes scan { from { top: -30%; } to { top: 100%; } }
-.s-scan .k { left: 74%; }
+.ft .s-scan .k { left: 74%; }
 .s-shield .frame { position: absolute; left: 12%; right: 12%; top: 10%; bottom: 22%; border: 2px solid var(--cyan); border-radius: 8px; box-shadow: 0 0 18px rgba(63, 216, 255, .6), inset 0 0 18px rgba(63, 216, 255, .3); animation: pulse 2.6s ease-in-out infinite; }
 @keyframes pulse { 50% { box-shadow: 0 0 30px rgba(63, 216, 255, .9), inset 0 0 26px rgba(63, 216, 255, .45); } }
-.s-shield .k { height: 54%; left: 84%; }
+.ft .s-shield .k { height: 54%; left: 84%; }
 .s-shield .t { position: absolute; left: 50%; top: 40%; transform: translateX(-50%); font: 500 22px/1 var(--f-mono); color: #dff7ff; text-shadow: 0 0 12px var(--cyan); }
 .s-sign .sg { position: absolute; left: 50%; top: 40%; transform: translateX(-8%); padding: 6px 10px; font: 600 12px/1 var(--f-mono); letter-spacing: .08em; color: #ffe0bf; border: 1.5px solid var(--amber); border-radius: 6px; background: rgba(20, 10, 0, .75); box-shadow: 0 0 16px rgba(255, 159, 28, .7), inset 0 0 8px rgba(255, 159, 28, .4); animation: flick 4s infinite; white-space: nowrap; }
 @keyframes flick { 0%, 6%, 9%, 100% { opacity: 1; } 7% { opacity: .4; } }
-.s-sign .k { left: 34%; }
+.ft .s-sign .k { left: 34%; }
 .s-portal .ring { position: absolute; left: 50%; bottom: 10px; width: 46%; height: 26px; transform: translateX(-50%); border-radius: 50%; border: 2.5px solid var(--amber); box-shadow: 0 0 20px var(--amber), inset 0 0 14px var(--amber); animation: spinr 2s linear infinite; }
 @keyframes spinr { 50% { box-shadow: 0 0 34px var(--hot), inset 0 0 20px var(--amber); } }
 .s-portal .file { position: absolute; left: 50%; top: 10%; width: 24px; height: 30px; margin-left: -12px; border-radius: 3px; background: #e8eef7; animation: drop 2s ease-in infinite; }
 .s-portal .file::after { content: "PDF"; position: absolute; left: 2px; bottom: 3px; font: 700 7px/1 var(--f-mono); color: #c0392b; }
 @keyframes drop { 0% { transform: translateY(0); opacity: 1; } 80% { opacity: 1; } 100% { transform: translateY(140px) scale(.4); opacity: 0; } }
-.s-portal .k { left: 22%; height: 70%; }
+.ft .s-portal .k { left: 22%; height: 70%; }
 .s-lights .edge { position: absolute; inset: 0; border: 10px solid transparent; border-image: linear-gradient(90deg, var(--amber), var(--cyan), var(--amber)) 1; animation: beat .5s ease-in-out infinite alternate; opacity: .4; filter: blur(2px); }
 @keyframes beat { to { opacity: 1; } }
 .s-clones .cl { position: absolute; bottom: 10px; height: 68%; width: auto; aspect-ratio: 240 / 384; opacity: .5; filter: hue-rotate(165deg) saturate(2.2) brightness(1.35) drop-shadow(0 0 10px var(--cyan)); animation: flick 3s infinite; }
 .s-board .bd { position: absolute; left: 50%; bottom: 22px; width: 38%; height: 10px; transform: translateX(-50%); border-radius: 8px; background: linear-gradient(90deg, #1a2433, #2a3446); box-shadow: 0 0 0 1px var(--cyan), 0 10px 24px rgba(63, 216, 255, .7); }
-.s-board .k { bottom: 30px; height: 70%; }
+.ft .s-board .k { bottom: 30px; height: 70%; }
 .s-board .mv { position: absolute; inset: 0; animation: hover 3.4s ease-in-out infinite; }
 @keyframes hover { 0%, 100% { transform: translate(-22%, 0) rotate(-4deg); } 50% { transform: translate(22%, -8px) rotate(4deg); } }
 .s-dunk .bin { position: absolute; right: 16%; bottom: 10px; width: 46px; height: 56px; border: 1.5px solid var(--cyan); border-top: 0; border-radius: 0 0 8px 8px; background: rgba(63, 216, 255, .08); box-shadow: 0 0 16px rgba(63, 216, 255, .5); }
 .s-dunk .bin::before { content: ""; position: absolute; left: -6px; right: -6px; top: -4px; height: 4px; border-radius: 3px; background: var(--cyan); box-shadow: 0 0 10px var(--cyan); }
 .s-dunk .ball { position: absolute; width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fff, #c9d3e0 60%, #7f8ba0); animation: arc 2.2s ease-in-out infinite; }
 @keyframes arc { 0% { left: 34%; bottom: 120px; } 50% { left: 62%; bottom: 170px; } 80% { left: 76%; bottom: 60px; } 100% { left: 76%; bottom: 20px; opacity: 0; } }
-.s-dunk .k { left: 30%; }
-.s-level .lv { position: absolute; left: 50%; top: 14%; transform: translateX(-50%); font: 300 28px/1 var(--f-wide); letter-spacing: .14em; color: #fff5ea; text-shadow: 0 0 14px rgba(255, 140, 40, .9); white-space: nowrap; animation: lvpop 3s ease-in-out infinite; }
+.ft .s-dunk .k { left: 30%; }
+.s-level .lv { position: absolute; left: 50%; top: 9%; transform: translateX(-50%); font: 300 clamp(18px, 2vw, 26px)/1 var(--f-wide); letter-spacing: .14em; color: #fff5ea; text-shadow: 0 0 14px rgba(255, 140, 40, .9); white-space: nowrap; animation: lvpop 3s ease-in-out infinite; }
 @keyframes lvpop { 0%, 100% { transform: translateX(-50%) scale(.95); opacity: .7; } 40% { transform: translateX(-50%) scale(1.08); opacity: 1; } }
-.s-level .k { height: 66%; }
+.ft .s-level .k { height: 66%; }
 .s-recap .card { position: absolute; left: 50%; top: 12px; transform: translateX(-50%) rotate(-3deg); width: 118px; height: 148px; border-radius: 10px; border: 2px solid var(--amber); background: #0a0d14; box-shadow: 0 0 20px rgba(255, 140, 40, .4); padding: 10px; display: grid; gap: 6px; align-content: start; }
 .s-recap .card b { font: 300 13px/1 var(--f-wide); letter-spacing: .2em; color: #fff5ea; }
 .s-recap .card i { height: 22px; border-radius: 4px; background: rgba(255, 159, 28, .14); border: 1px solid rgba(255, 159, 28, .3); }
-.s-recap .k { left: 80%; height: 64%; }
+.ft .s-recap .k { left: 80%; height: 64%; }
 .s-bomb .shot { position: absolute; inset: 12% 10% 10%; border-radius: 6px; border: 1px dashed rgba(255, 255, 255, .5); }
 .s-bomb .flash { position: absolute; inset: 0; background: #fff; animation: flash 3s infinite; opacity: 0; }
 @keyframes flash { 0%, 40%, 100% { opacity: 0; } 42% { opacity: .85; } 50% { opacity: 0; } }
-.s-bomb .k { left: 78%; }
+.ft .s-bomb .k { left: 78%; }
 
 .badgegrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
 .bd2 { padding: 16px 18px; display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: center; }
@@ -135,13 +135,27 @@
 .rcard .ft2 .bar i { display: block; height: 100%; width: 64%; background: linear-gradient(90deg, var(--amber), var(--cyan)); }
 .rcard .ft2 span { font: 500 11px/1 var(--f-mono); color: var(--muted); letter-spacing: .1em; }
 @media (max-width: 860px) { .recap { grid-template-columns: 1fr; } }
+/* the playground */
+.play { display: grid; gap: 16px; }
+.moves { display: flex; flex-wrap: wrap; gap: 8px; }
+.moves button { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, .13); background: linear-gradient(160deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .02)); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: #fff; font: 500 12px/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; transition: border-color .2s, box-shadow .2s, transform .2s, opacity .2s; }
+.moves button i { width: 8px; height: 8px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+.moves button.c i { background: var(--cyan); box-shadow: 0 0 8px var(--cyan); }
+.moves button:hover, .moves button:focus-visible { border-color: var(--amber); box-shadow: 0 0 18px rgba(255, 130, 30, .25); transform: translateY(-2px); outline: none; }
+.moves button[aria-disabled="true"] { opacity: .38; }
+.moves button[aria-disabled="true"] i { background: var(--dim); box-shadow: none; }
+.play-note { color: var(--muted); font: 400 12.5px/1.5 var(--f-mono); margin: 0; }
+.ft .try { margin-top: 10px; align-self: start; padding: 7px 11px; border-radius: 8px; border: 1px solid rgba(63, 216, 255, .35); background: rgba(63, 216, 255, .06); color: var(--cyan); font: 500 11px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; }
+.ft .try:hover, .ft .try:focus-visible { border-color: var(--cyan); box-shadow: 0 0 14px rgba(63, 216, 255, .3); outline: none; }
+.ft.off .try { opacity: .4; }
 </style>
+<link rel="stylesheet" href="/kyro-desk.css?v=20261208b">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <canvas id="space" aria-hidden="true"></canvas><div class="grid-bg" aria-hidden="true"></div>
 <header class="nav"><div class="wrap bar">
-  <a class="brand" href="/" aria-label="Kyro by Apex.OS, home"><span class="co"><b>Apex</b>.OS</span><span class="word">KYRO</span></a>
+  <a class="brand" href="/" aria-label="Kyro by Arceon, home"><span class="co"><b>Arc</b>eon</span><span class="word">KYRO</span></a>
   <nav aria-label="Main"><ul id="navlinks">
     <li><a href="/">Home</a></li>
     <li><a href="/kyro">Meet Kyro</a></li>
@@ -159,6 +173,25 @@
     <div class="kicker">Kyro Live</div>
     <h1 class="h1" id="h">Your desktop. <span class="glow">His playground.</span></h1>
     <p class="lead">Seventeen things Kyro does on your real screen, built in three waves. Each one has its own switch in Settings, so you decide how lively he gets. Flip the switches below to see what changes.</p>
+  </div>
+</section>
+
+<section class="sec" id="playground" style="padding-top:0" aria-labelledby="pg-h">
+  <div class="wrap play">
+    <div class="sec-head rv"><div class="kicker">Playground</div><h2 class="h2" id="pg-h">Don't read about it. <span class="glow">Try it.</span></h2>
+      <p class="lead">This is Kyro's little desktop. Press a move, or play with him directly: click, double-click for the HUD, rest the pointer on him for his wheel, drag and let go to throw him. Flip a switch on a card below and that move switches off here too, just like in his Settings.</p></div>
+    <div class="kd rv" data-desk id="playdesk" aria-label="Kyro's little desktop: press a move below or play with him">
+      <img class="kd-static" src="/img/kyro/idle_1.webp" alt="Kyro standing on the taskbar" width="240" height="384">
+    </div>
+    <div class="moves" role="group" aria-label="Try a move">
+      <button type="button" data-m="throw"><i></i>Throw him</button><button type="button" data-m="pet"><i></i>Pet him</button>
+      <button type="button" data-m="mail" class="c"><i></i>Holo mail</button><button type="button" data-m="scan" class="c"><i></i>Holo-scan</button>
+      <button type="button" data-m="shield" data-a="focus" class="c"><i></i>Focus shield</button><button type="button" data-m="sign" class="c"><i></i>Holo sign</button>
+      <button type="button" data-m="portal" class="c"><i></i>Portal drop</button><button type="button" data-m="lights"><i></i>Light show</button>
+      <button type="button" data-m="clones"><i></i>Shadow clones</button><button type="button" data-m="board"><i></i>Hoverboard</button>
+      <button type="button" data-m="dunk"><i></i>Slam dunk</button><button type="button" data-m="recap"><i></i>Recap card</button>
+    </div>
+    <p class="play-note">A demo in your browser: the real moves run on your own PC, each with its own switch.</p>
   </div>
 </section>
 
@@ -275,15 +308,16 @@
 </main>
 <footer class="foot"><div class="wrap">
   <div class="cols">
-    <div class="about"><a class="brand" href="/" aria-label="Kyro by Apex.OS, home"><span class="co"><b>Apex</b>.OS</span><span class="word">KYRO</span></a>
-      <p>Kyro is a private AI companion that lives on your own PC. Designed and built by Apex.OS in Durban, South Africa.</p></div>
+    <div class="about"><a class="brand" href="/" aria-label="Kyro by Arceon, home"><span class="co"><b>Arc</b>eon</span><span class="word">KYRO</span></a>
+      <p>Kyro is a private AI companion that lives on your own PC. Designed and built by Arceon in Durban, South Africa.</p></div>
     <div><h4>Kyro</h4><ul><li><a href="/kyro">Meet Kyro</a></li><li><a href="/kyro#moves">His moves</a></li><li><a href="/live">Kyro Live</a></li><li><a href="/abilities">Abilities</a></li></ul></div>
     <div><h4>Trust</h4><ul><li><a href="/#privacy">How your data stays yours</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/#faq">Questions</a></li></ul></div>
-    <div><h4>Apex.OS</h4><ul><li><a href="/creator">The creator</a></li><li><a href="/creator#story">The story</a></li><li><a href="/creator#contact">Get in touch</a></li></ul></div>
+    <div><h4>Arceon</h4><ul><li><a href="/creator">The creator</a></li><li><a href="/creator#story">The story</a></li><li><a href="/creator#contact">Get in touch</a></li></ul></div>
   </div>
-  <div class="legal"><span>&copy; 2026 Apex.OS &middot; Kyro is a product of Apex.OS</span><span>Built for one owner &middot; Durban</span></div>
+  <div class="legal"><span>&copy; 2026 Arceon &middot; Kyro is a product of Arceon</span><span>Built for one owner &middot; Durban</span></div>
 </div></footer>
-<script src="/kyro.js?v=20261208"></script>
+<script src="/kyro.js?v=20261208b"></script>
+<script src="/kyro-desk.js?v=20261208b"></script>
 <script>
 (() => {
   const { $, $$ } = window.KYRO;
@@ -291,9 +325,34 @@
     $$(".tabs button").forEach(x => x.setAttribute("aria-selected", String(x === b)));
     $$("#feats .ft").forEach(f => f.hidden = !(b.dataset.w === "all" || f.dataset.w === b.dataset.w));
   }));
+  // the playground: buttons, the cards' switches and "Try it" all drive the same little desktop
+  const pd = $("#playdesk"), desk = () => pd && pd._desk;
+  const CARD = { "Throw him": "throw", "Pets and pokes": "pet", "Holo mail": "mail", "Holo-scan": "scan", "Focus shield": "shield",
+    "Holo sign": "sign", "Portal drop": "portal", "Light show": "lights", "Shadow clones": "clones", "Hoverboard": "board",
+    "Slam dunk": "dunk", "Daily recap card": "recap" };
+  const ACT = { shield: "focus" };
+  const run = m => {
+    const b = $(`.moves button[data-m="${m}"]`);
+    if (b && b.getAttribute("aria-disabled") === "true") { desk() && desk().say("That move's switched off. Flip its switch back on below."); return; }
+    desk() && desk().act(ACT[m] || m);
+  };
+  $$(".moves button").forEach(b => b.addEventListener("click", () => run(b.dataset.m)));
+  $$("#feats .ft").forEach(f => {
+    const name = (f.querySelector("h3") || {}).textContent, m = CARD[name];
+    if (!m) return;
+    const t = document.createElement("button"); t.type = "button"; t.className = "try"; t.textContent = "Try it \u25b8";
+    t.setAttribute("aria-label", `Try ${name} in the playground`);
+    t.addEventListener("click", () => { pd.scrollIntoView({ behavior: window.KYRO.reduce ? "auto" : "smooth", block: "center" }); setTimeout(() => run(m), window.KYRO.reduce ? 0 : 650); });
+    f.querySelector(".body").appendChild(t);
+  });
   $$(".tog").forEach(t => t.addEventListener("click", () => {
     const on = t.getAttribute("aria-checked") !== "true"; t.setAttribute("aria-checked", String(on));
-    t.closest(".ft").classList.toggle("off", !on);
+    const f = t.closest(".ft"); f.classList.toggle("off", !on);
+    const m = CARD[(f.querySelector("h3") || {}).textContent];
+    if (m) {
+      desk() && desk().setMove(m, on);
+      const b = $(`.moves button[data-m="${m}"]`); b && b.setAttribute("aria-disabled", String(!on));
+    }
   }));
   const B = [["Frequent flyer", "You threw Kyro for the first time."], ["Air miles", "You've thrown Kyro 25 times."], ["Surf's up", "You gave Kyro a ride on a window."],
     ["Wipeout", "You shook Kyro off a window."], ["Good company", "You've petted Kyro 20 times."], ["Holo-scanner", "Your first holo-scan."],

@@ -1,4 +1,4 @@
-/* Kyro by Apex.OS: shared page code. No libraries. Everything degrades: no JS = static page, reduced motion = still. */
+/* Kyro by Arceon: shared page code. No libraries. Everything degrades: no JS = static page, reduced motion = still. */
 (() => {
   "use strict";
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];

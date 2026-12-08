@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kyro · Apex.OS presents Kyro</title>
-<meta name="description" content="Apex.OS presents Kyro: a private, voice-first AI who lives on your own PC. He runs your inbox, calendar and research, walks your desktop, and keeps every byte with you.">
+<title>Kyro · Arceon presents Kyro</title>
+<meta name="description" content="Arceon presents Kyro: a private, voice-first AI who lives on your own PC. He runs your inbox, calendar and research, walks your desktop, and keeps every byte with you.">
 <meta name="author" content="Nazeem Mohamed">
 <meta name="google-site-verification" content="1N6a6pXKOEnvZiHcJRfrwycGcZPy123isndamWPTtgw" />
 <link rel="canonical" href="https://apex-os-sync.vercel.app/">
 <meta name="theme-color" content="#04060b">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Kyro by Apex.OS">
+<meta property="og:site_name" content="Kyro by Arceon">
 <meta property="og:url" content="https://apex-os-sync.vercel.app/">
-<meta property="og:title" content="Kyro · Apex.OS presents Kyro">
-<meta property="og:description" content="Apex.OS presents Kyro: a private, voice-first AI who lives on your own PC. He runs your inbox, calendar and research, walks your desktop, and keeps every byte with you.">
+<meta property="og:title" content="Kyro · Arceon presents Kyro">
+<meta property="og:description" content="Arceon presents Kyro: a private, voice-first AI who lives on your own PC. He runs your inbox, calendar and research, walks your desktop, and keeps every byte with you.">
 <meta property="og:image" content="https://apex-os-sync.vercel.app/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kyro standing in front of his energy core, under the words Apex.OS presents Kyro">
+<meta property="og:image:alt" content="Kyro standing in front of his energy core, under the words Arceon presents Kyro">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Kyro · Apex.OS presents Kyro">
-<meta name="twitter:description" content="Apex.OS presents Kyro: a private, voice-first AI who lives on your own PC. He runs your inbox, calendar and research, walks your desktop, and keeps every byte with you.">
+<meta name="twitter:title" content="Kyro · Arceon presents Kyro">
+<meta name="twitter:description" content="Arceon presents Kyro: a private, voice-first AI who lives on your own PC. He runs your inbox, calendar and research, walks your desktop, and keeps every byte with you.">
 <meta name="twitter:image" content="https://apex-os-sync.vercel.app/og.jpg">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/kyro.css?v=20261208">
+<link rel="stylesheet" href="/kyro.css?v=20261208b">
 <style>
 .hero { min-height: 100svh; display: grid; align-items: center; padding: calc(96px + env(safe-area-inset-top, 0px)) 0 60px; position: relative; overflow: hidden; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 30px; align-items: center; }
@@ -79,7 +79,7 @@
 .meet { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 6vw, 80px); align-items: center; }
 .poses { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .pose { position: relative; aspect-ratio: 240 / 330; overflow: hidden; display: grid; place-items: end center; padding-top: 10px; cursor: default; }
-.pose img { width: 88%; aspect-ratio: 240 / 384; object-fit: contain; margin-bottom: -14%; transition: transform .4s cubic-bezier(.2, .7, .2, 1); }
+.pose img { position: absolute; left: 6%; bottom: -12%; width: 88%; height: auto; aspect-ratio: 240 / 384; object-fit: contain; transition: transform .4s cubic-bezier(.2, .7, .2, 1); }
 .pose:hover img { transform: translateY(-6px) scale(1.03); }
 .pose span { position: absolute; left: 10px; top: 10px; font: 500 10.5px/1 var(--f-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
 .pose::after { content: ""; position: absolute; inset: auto 0 0; height: 40%; background: linear-gradient(transparent, rgba(255, 130, 30, .1)); pointer-events: none; }
@@ -88,26 +88,12 @@
 .traits b { color: var(--amber); font-weight: 600; min-width: 74px; }
 @media (max-width: 900px) { .meet { grid-template-columns: 1fr; } .traits { grid-template-columns: 1fr; } }
 
-/* desktop demo */
-.desk { position: relative; aspect-ratio: 16 / 8.4; border-radius: 16px; overflow: hidden; border: 1px solid var(--line-2); background: linear-gradient(160deg, #0d1a2e, #0a0f1a 55%, #1a0f08); box-shadow: 0 40px 90px rgba(0, 0, 0, .55); }
-.desk .wnd { position: absolute; border-radius: 8px; background: rgba(16, 21, 31, .96); border: 1px solid rgba(255, 255, 255, .1); box-shadow: 0 16px 40px rgba(0, 0, 0, .5); }
-.desk .wnd::before { content: ""; display: block; height: 22px; border-bottom: 1px solid rgba(255, 255, 255, .07); background: rgba(255, 255, 255, .03); border-radius: 8px 8px 0 0; }
-.desk .wnd i { display: block; height: 7px; margin: 10px 12px 0; border-radius: 4px; background: rgba(255, 255, 255, .07); }
-.desk .wnd i:nth-child(2n) { width: 60%; } .desk .wnd i:nth-child(3n) { width: 80%; background: rgba(255, 159, 28, .14); }
-.desk .w1 { left: 7%; top: 12%; width: 40%; height: 50%; }
-.desk .w2 { left: 54%; top: 26%; width: 38%; height: 44%; }
-.desk .taskbar { position: absolute; inset: auto 0 0; height: 9%; background: rgba(8, 10, 16, .92); border-top: 1px solid rgba(255, 255, 255, .08); display: flex; align-items: center; justify-content: center; gap: 1.2%; }
-.desk .taskbar s { width: 2.4%; aspect-ratio: 1; border-radius: 5px; background: rgba(255, 255, 255, .1); }
-.desk .taskbar s:nth-child(3) { background: rgba(255, 159, 28, .5); box-shadow: 0 0 10px rgba(255, 159, 28, .5); }
-.desk .walker { position: absolute; width: 9%; aspect-ratio: 240 / 384; bottom: 9%; left: 0; z-index: 3; }
-.desk .walker img { width: 100%; height: 100%; }
-.desk .walker.flip img { transform: scaleX(-1); }
-.desk .mini { position: absolute; z-index: 4; padding: 8px 12px; font-size: clamp(10px, 1.15vw, 14px); width: max-content; max-width: 30%; opacity: 0; transition: opacity .3s; }
-.desk .mini.on { opacity: 1; }
-.desk .prints { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
-.desk .prints b { position: absolute; width: .7%; aspect-ratio: 1.6; border-radius: 50%; background: var(--amber); box-shadow: 0 0 8px var(--amber); opacity: .8; transition: opacity 1.6s; }
-.desk-caption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 18px; color: var(--muted); font: 400 13px/1.4 var(--f-mono); letter-spacing: .04em; }
-.desk-caption b { color: var(--amber); font-weight: 500; }
+/* desktop demo: the little desktop lives in kyro-desk.css */
+.desk-help { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.desk-help span { display: inline-flex; align-items: center; gap: 8px; padding: 9px 13px; border-radius: 999px; border: 1px solid var(--line-2); background: rgba(9, 13, 21, .6); font: 400 12.5px/1 var(--f-mono); letter-spacing: .04em; color: var(--soft); }
+.desk-help b { color: var(--amber); font-weight: 500; }
+@media (max-width: 560px) { .desk-help span { flex-wrap: wrap; max-width: 100%; line-height: 1.7; } .mark { font-size: 18vw; transform: scaleX(1.12); } .stage .core { inset: 0; } }
+.desk-help kbd { font: 500 11px/1 var(--f-mono); padding: 3px 6px; border-radius: 5px; border: 1px solid var(--line-2); color: #fff; }
 
 /* systems preview */
 .sysrow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
@@ -123,7 +109,9 @@
 .live-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .lv { overflow: hidden; display: grid; grid-template-rows: 190px auto; }
 .lv .art { position: relative; display: grid; place-items: end center; overflow: hidden; background: radial-gradient(70% 80% at 50% 100%, rgba(255, 130, 30, .16), transparent 70%); border-bottom: 1px solid var(--line); }
-.lv .art img { height: 92%; width: auto; aspect-ratio: 240 / 384; }
+.lv .art img { position: absolute; left: 50%; top: var(--y, 24px); height: 353px; width: auto; aspect-ratio: 240 / 384; transform: translateX(-50%); }
+.lv .art img.full { top: auto; bottom: 22px; height: 156px; }
+.lv .art img.fx-clone { left: 22%; top: 46px; height: 220px !important; }
 .lv .txt { padding: 20px 22px 22px; }
 .lv h3 { font: 600 20px/1.2 var(--f-body); margin-bottom: 6px; }
 .lv p { margin: 0; color: var(--soft); font-size: 15.5px; font-weight: 300; }
@@ -185,7 +173,7 @@
 .kill b { display: block; font-size: 16px; } .kill span { font: 400 12.5px/1.3 var(--f-mono); color: var(--muted); }
 html.held .core canvas { filter: grayscale(1) brightness(.6); }
 html.held .kyro img, html.held .walker img { filter: grayscale(1) brightness(.7); }
-@media (max-width: 800px) { .vault { grid-template-columns: 1fr; } .vault .big { grid-row: auto; } }
+@media (max-width: 800px) { .vault { grid-template-columns: 1fr; } .vault .big { grid-row: auto; padding-bottom: 150px; } .vault .big .core { width: 62%; right: -12%; bottom: -26%; opacity: .4; } }
 
 /* faq */
 .faq { display: grid; gap: 10px; max-width: 860px; margin-inline: auto; }
@@ -196,13 +184,14 @@ html.held .kyro img, html.held .walker img { filter: grayscale(1) brightness(.7)
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { margin: 0 0 20px; color: var(--soft); font-weight: 300; max-width: 70ch; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://apex-os-sync.vercel.app/#org", "name": "Apex.OS", "url": "https://apex-os-sync.vercel.app/", "founder": {"@id": "https://apex-os-sync.vercel.app/#creator"}}, {"@type": "SoftwareApplication", "name": "Kyro", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows", "url": "https://apex-os-sync.vercel.app/", "image": "https://apex-os-sync.vercel.app/og.jpg", "publisher": {"@id": "https://apex-os-sync.vercel.app/#org"}, "author": {"@id": "https://apex-os-sync.vercel.app/#creator"}, "description": "Apex.OS presents Kyro: a private, voice-first AI who lives on your own PC. He runs your inbox, calendar and research, walks your desktop, and keeps every byte with you."}, {"@type": "Person", "@id": "https://apex-os-sync.vercel.app/#creator", "name": "Nazeem Mohamed", "jobTitle": "Founder of Apex.OS, creator of Kyro", "email": "mailto:nazeemmohamed488@gmail.com"}]}</script>
+<link rel="stylesheet" href="/kyro-desk.css?v=20261208b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://apex-os-sync.vercel.app/#org", "name": "Arceon", "url": "https://apex-os-sync.vercel.app/", "founder": {"@id": "https://apex-os-sync.vercel.app/#creator"}}, {"@type": "SoftwareApplication", "name": "Kyro", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows", "url": "https://apex-os-sync.vercel.app/", "image": "https://apex-os-sync.vercel.app/og.jpg", "publisher": {"@id": "https://apex-os-sync.vercel.app/#org"}, "author": {"@id": "https://apex-os-sync.vercel.app/#creator"}, "description": "Arceon presents Kyro: a private, voice-first AI who lives on your own PC. He runs your inbox, calendar and research, walks your desktop, and keeps every byte with you."}, {"@type": "Person", "@id": "https://apex-os-sync.vercel.app/#creator", "name": "Nazeem Mohamed", "jobTitle": "Founder of Arceon, creator of Kyro", "email": "mailto:nazeemmohamed488@gmail.com"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <canvas id="space" aria-hidden="true"></canvas><div class="grid-bg" aria-hidden="true"></div>
 <header class="nav"><div class="wrap bar">
-  <a class="brand" href="/" aria-label="Kyro by Apex.OS, home"><span class="co"><b>Apex</b>.OS</span><span class="word">KYRO</span></a>
+  <a class="brand" href="/" aria-label="Kyro by Arceon, home"><span class="co"><b>Arc</b>eon</span><span class="word">KYRO</span></a>
   <nav aria-label="Main"><ul id="navlinks">
     <li><a href="/" aria-current="page">Home</a></li>
     <li><a href="/kyro">Meet Kyro</a></li>
@@ -215,10 +204,10 @@ html.held .kyro img, html.held .walker img { filter: grayscale(1) brightness(.7)
   <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span></button>
 </div></header>
 <main id="main">
-<section class="hero" aria-label="Apex.OS presents Kyro">
+<section class="hero" aria-label="Arceon presents Kyro">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="presents"><b>Apex.OS</b> presents <i aria-hidden="true"></i></div>
+      <div class="presents"><b>Arceon</b> presents <i aria-hidden="true"></i></div>
       <h1 class="mark" aria-label="Kyro"><span style="--i:0">K</span><span style="--i:1">Y</span><span style="--i:2">R</span><span style="--i:3">O</span></h1>
       <p class="tagline">Your AI. Your PC. <span class="am">Your mate on the desktop.</span></p>
       <p class="lead">Kyro runs your inbox, calendar, research and screen work by voice, then walks your taskbar, rides your windows and keeps you company. He lives on your own PC, and everything he knows stays there.</p>
@@ -283,16 +272,15 @@ html.held .kyro img, html.held .walker img { filter: grayscale(1) brightness(.7)
   <div class="wrap">
     <div class="sec-head rv"><div class="kicker">He lives on your desktop</div>
       <h2 class="h2" id="desk-h">The taskbar is his street. <span class="am">Window tops are rooftops.</span></h2>
-      <p class="lead">He walks, runs, sits on title bars and jumps between windows, but never moves or touches your windows. When you need him, he stops and faces you.</p></div>
-    <div class="desk rv" id="desk" aria-label="A small animated desktop where Kyro walks along the taskbar">
-      <div class="wnd w1" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="wnd w2" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="prints" id="prints" aria-hidden="true"></div>
-      <div class="walker" id="walker"><img class="kyro-img" src="/img/kyro/walk_1.webp" alt="" width="240" height="384"></div>
-      <div class="bubble mini" id="deskbubble" role="status"><b>KYRO</b><span></span></div>
-      <div class="taskbar" aria-hidden="true"><s></s><s></s><s></s><s></s><s></s><s></s></div>
+      <p class="lead">He walks, sits on title bars, hops between windows and takes his hoverboard for a spin, but never moves or touches your windows. Try him: this one is live.</p></div>
+    <div class="kd rv" data-desk id="desk" aria-label="Kyro's little desktop: a live demo you can play with">
+      <img class="kd-static" src="/img/kyro/idle_1.webp" alt="Kyro standing on the taskbar" width="240" height="384">
     </div>
-    <div class="desk-caption"><span><b>Footsteps</b> glow amber where he walks</span><span><b>Click</b> him to chat &middot; <b>double-click</b> for his HUD</span><span><b>Right-click</b> for his quick-action wheel</span></div>
+    <div class="desk-help" aria-label="How to play with him">
+      <span><b>Click</b> him to chat</span><span><b>Double-click</b> for his HUD: he steps into it</span>
+      <span><b>Rest the pointer</b> on him for his wheel</span><span><b>Drag</b> and let go to throw him</span>
+      <span>Keyboard: <kbd>Tab</kbd> to him, <kbd>Enter</kbd> HUD, <kbd>W</kbd> wheel, <kbd>T</kbd> throw</span>
+    </div>
   </div>
 </section>
 
@@ -317,12 +305,12 @@ html.held .kyro img, html.held .walker img { filter: grayscale(1) brightness(.7)
       <h2 class="h2" id="live-h">Things no assistant <span class="glow">has ever done</span> on a desktop.</h2>
       <p class="lead">Throw him across your screens. Watch him deliver urgent mail as a hologram. Empty the Recycle Bin and he slam-dunks it. Seventeen live moves, each with its own on/off switch.</p></div>
     <div class="live-grid">
-      <article class="lv panel rv"><div class="art"><img src="/img/kyro/jump_tuck.webp" alt="Kyro tucked into a spin mid-air" loading="lazy" width="240" height="384"></div><div class="txt"><h3>Throw him</h3><p>Grab Kyro and fling him. He spins, bounces off the screen edges and lands on his feet.</p></div></article>
+      <article class="lv panel rv"><div class="art"><img src="/img/kyro/jump_tuck.webp" alt="Kyro tucked into a spin mid-air" loading="lazy" width="240" height="384" style="--y:-84px"></div><div class="txt"><h3>Throw him</h3><p>Grab Kyro and fling him. He spins, bounces off the screen edges and lands on his feet.</p></div></article>
       <article class="lv panel rv" style="--d:.05s"><div class="art"><img src="/img/kyro/letter.webp" alt="Kyro reading a letter" loading="lazy" width="240" height="384"><span class="fx-env" aria-hidden="true"></span></div><div class="txt"><h3>Holo mail</h3><p>An urgent email arrives as a glowing envelope. He opens it and reads you the gist.</p></div></article>
-      <article class="lv panel rv" style="--d:.1s"><div class="art"><img src="/img/kyro/idle_2.webp" alt="Kyro riding a hoverboard" loading="lazy" width="240" height="384" style="margin-bottom:22px"><span class="fx-board" aria-hidden="true"></span></div><div class="txt"><h3>Hoverboard</h3><p>He has his own board. Every few minutes he takes it for a spin round your screens, leaning into the turns and steering clear of your mouse.</p><span class="say">All on his own</span></div></article>
-      <article class="lv panel rv"><div class="art"><img src="/img/kyro/typing.webp" alt="Kyro typing, with a cyan shadow clone beside him" loading="lazy" width="240" height="384"><img class="fx-clone" src="/img/kyro/magnifier.webp" alt="" style="left:8%" loading="lazy"></div><div class="txt"><h3>Shadow clones</h3><p>On a long job he splits into holographic clones that work beside him, one on each screen.</p></div></article>
+      <article class="lv panel rv" style="--d:.1s"><div class="art"><img class="full" src="/img/kyro/idle_2.webp" alt="Kyro riding a hoverboard" loading="lazy" width="240" height="384"><span class="fx-board" aria-hidden="true"></span></div><div class="txt"><h3>Hoverboard</h3><p>He has his own board. Every few minutes he takes it for a spin round your screens, leaning into the turns and steering clear of your mouse.</p><span class="say">All on his own</span></div></article>
+      <article class="lv panel rv"><div class="art"><img src="/img/kyro/typing.webp" alt="Kyro typing, with a cyan shadow clone beside him" loading="lazy" width="240" height="384"><img class="fx-clone" src="/img/kyro/magnifier.webp" alt="" loading="lazy"></div><div class="txt"><h3>Shadow clones</h3><p>On a long job he splits into holographic clones that work beside him, one on each screen.</p></div></article>
       <article class="lv panel rv" style="--d:.05s"><div class="art"><img src="/img/kyro/point.webp" alt="Kyro pointing at a neon sign" loading="lazy" width="240" height="384"><span class="fx-sign" aria-hidden="true">CALL MOM 5PM</span></div><div class="txt"><h3>Holo sign</h3><p>Ask him to hold a note and he carries it as a neon sign until you say it's done.</p><span class="say">"Hold up a sign: call mom at five"</span></div></article>
-      <article class="lv panel rv" style="--d:.1s"><div class="art"><img src="/img/kyro/portal_out3.webp" alt="Kyro stepping out of an amber portal" loading="lazy" width="240" height="384"></div><div class="txt"><h3>Portals</h3><p>Drop files into his amber portal and, once you say yes, they land on your phone over Telegram.</p></div></article>
+      <article class="lv panel rv" style="--d:.1s"><div class="art"><img src="/img/kyro/portal_out3.webp" alt="Kyro stepping out of an amber portal" loading="lazy" width="240" height="384" style="--y:-74px"></div><div class="txt"><h3>Portals</h3><p>Drop files into his amber portal and, once you say yes, they land on your phone over Telegram.</p></div></article>
     </div>
     <p style="margin-top:26px" class="rv"><a class="btn ghost" href="/live">All seventeen live moves <span aria-hidden="true">&rarr;</span></a></p>
   </div>
@@ -391,8 +379,8 @@ html.held .kyro img, html.held .walker img { filter: grayscale(1) brightness(.7)
   <div class="wrap">
     <div class="sec-head center rv"><div class="kicker">Questions</div><h2 class="h2" id="faq-h">Asked and <span class="am">answered.</span></h2></div>
     <div class="faq">
-      <details class="panel"><summary>Who makes Kyro?</summary><p>Apex.OS. Apex.OS is the company; Kyro is its product. Kyro is designed and built by Nazeem Mohamed, the founder of Apex.OS.</p></details>
-      <details class="panel"><summary>What happened to Apex?</summary><p>Apex was the assistant's old name. It has been completely remodelled into Kyro: a new look, a new voice, a new personality and a new HUD. Apex.OS lives on as the company that makes him.</p></details>
+      <details class="panel"><summary>Who makes Kyro?</summary><p>Arceon. Arceon is the company; Kyro is its product. Kyro is designed and built by Nazeem Mohamed, the founder of Arceon.</p></details>
+      <details class="panel"><summary>What happened to Apex?</summary><p>Apex was the assistant's old name. It has been completely remodelled into Kyro: a new look, a new voice, a new personality and a new HUD. The company that makes him is now called Arceon.</p></details>
       <details class="panel"><summary>Does it cost anything to run?</summary><p>Nothing. He runs on your own PC and on the free tiers of the AI and messaging services he uses. No subscription, no meter ticking.</p></details>
       <details class="panel"><summary>What happens when my PC is off?</summary><p>A lightweight standby in your own Google account answers your Telegram messages and sends your reminders on time, then hands everything back the moment you're on.</p></details>
       <details class="panel"><summary>Will he get in my way?</summary><p>No. He never moves or touches your windows, goes quiet when you're busy, and every live move has its own switch in Settings. You can make him tiny, send him to sleep, or hide him with one click.</p></details>
@@ -404,22 +392,23 @@ html.held .kyro img, html.held .walker img { filter: grayscale(1) brightness(.7)
 
 <section class="sec" style="padding-top:0" aria-label="Get Kyro">
   <div class="wrap"><div class="band panel br rv">
-    <div><div class="kicker">Apex.OS presents Kyro</div><h2 class="h2">Ready when you are, <span class="glow">boss.</span></h2></div>
+    <div><div class="kicker">Arceon presents Kyro</div><h2 class="h2">Ready when you are, <span class="glow">boss.</span></h2></div>
     <div class="acts"><a class="btn pri" href="/creator#contact">Get Kyro</a><a class="btn ghost" href="/kyro#moves">Watch his moves</a></div>
   </div></div>
 </section>
 </main>
 <footer class="foot"><div class="wrap">
   <div class="cols">
-    <div class="about"><a class="brand" href="/" aria-label="Kyro by Apex.OS, home"><span class="co"><b>Apex</b>.OS</span><span class="word">KYRO</span></a>
-      <p>Kyro is a private AI companion that lives on your own PC. Designed and built by Apex.OS in Durban, South Africa.</p></div>
+    <div class="about"><a class="brand" href="/" aria-label="Kyro by Arceon, home"><span class="co"><b>Arc</b>eon</span><span class="word">KYRO</span></a>
+      <p>Kyro is a private AI companion that lives on your own PC. Designed and built by Arceon in Durban, South Africa.</p></div>
     <div><h4>Kyro</h4><ul><li><a href="/kyro">Meet Kyro</a></li><li><a href="/kyro#moves">His moves</a></li><li><a href="/live">Kyro Live</a></li><li><a href="/abilities">Abilities</a></li></ul></div>
     <div><h4>Trust</h4><ul><li><a href="/#privacy">How your data stays yours</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/#faq">Questions</a></li></ul></div>
-    <div><h4>Apex.OS</h4><ul><li><a href="/creator">The creator</a></li><li><a href="/creator#story">The story</a></li><li><a href="/creator#contact">Get in touch</a></li></ul></div>
+    <div><h4>Arceon</h4><ul><li><a href="/creator">The creator</a></li><li><a href="/creator#story">The story</a></li><li><a href="/creator#contact">Get in touch</a></li></ul></div>
   </div>
-  <div class="legal"><span>&copy; 2026 Apex.OS &middot; Kyro is a product of Apex.OS</span><span>Built for one owner &middot; Durban</span></div>
+  <div class="legal"><span>&copy; 2026 Arceon &middot; Kyro is a product of Arceon</span><span>Built for one owner &middot; Durban</span></div>
 </div></footer>
-<script src="/kyro.js?v=20261208"></script>
+<script src="/kyro.js?v=20261208b"></script>
+<script src="/kyro-desk.js?v=20261208b"></script>
 <script>
 (() => {
   const { $, $$, reduce } = window.KYRO;
@@ -446,41 +435,7 @@ html.held .kyro img, html.held .walker img { filter: grayscale(1) brightness(.7)
   $$(".states button").forEach(b => b.addEventListener("click", () => setState(b.dataset.state)));
   setState("idle");
 
-  // ---------------- the little desktop: Kyro walks the taskbar, leaves footprints, says something now and then
-  const desk = $("#desk"), walker = $("#walker"), wimg = walker.querySelector("img"), prints = $("#prints"), db = $("#deskbubble");
-  const LINES = ["40 tabs open again, boss?", "Inbox is clean. Love that.", "Rooftop break.", "Supplier's still waiting on you.", "Right, what are we breaking today?"];
-  let x = 12, dir = 1, f = 0, pause = 0, li = 0, lastT = 0, stepT = 0, vis = false;
-  new IntersectionObserver(es => vis = es[0].isIntersecting).observe(desk);
-  function step(t) {
-    requestAnimationFrame(step);
-    if (!vis || reduce || document.documentElement.classList.contains("held")) return;
-    const dt = Math.min(.05, (t - lastT) / 1000 || 0); lastT = t;
-    const W = desk.clientWidth, ww = walker.clientWidth;
-    if (pause > 0) {
-      pause -= dt; if (pause <= 0) { db.classList.remove("on"); }
-      return;
-    }
-    x += dir * dt * W * .06;
-    if (x > W - ww - 10) { dir = -1; }
-    if (x < 10) { dir = 1; }
-    walker.style.transform = `translateX(${x}px)`; walker.classList.toggle("flip", dir < 0);
-    stepT += dt;
-    if (stepT > .11) {
-      stepT = 0; f = (f + 1) % 8; wimg.src = `/img/kyro/walk_${f + 1}.webp`;
-      if (f % 4 === 0) {
-        const b = document.createElement("b"); b.style.left = (x + ww * (dir > 0 ? .45 : .5)) + "px"; b.style.bottom = (desk.clientHeight * .09 + 2 + (f ? 3 : 0)) + "px";
-        prints.appendChild(b); requestAnimationFrame(() => b.style.opacity = 0); setTimeout(() => b.remove(), 1700);
-      }
-    }
-    if (Math.random() < dt * .12) {
-      pause = 2.6; wimg.src = "/img/kyro/idle_1.webp";
-      db.querySelector("span").textContent = LINES[li++ % LINES.length];
-      const bx = Math.min(Math.max(8, x - 20), W - db.clientWidth - 8);
-      db.style.left = bx + "px"; db.style.bottom = (desk.clientHeight * .09 + walker.clientHeight + 10) + "px"; db.classList.add("on");
-    }
-  }
-  for (let i = 1; i <= 8; i++) { const im = new Image(); im.src = `/img/kyro/walk_${i}.webp`; }
-  requestAnimationFrame(step);
+  // ---------------- the little desktop: kyro-desk.js builds it from data-desk
 
   // ---------------- conversation + waveform plays when in view
   const convo = $("#convo"), lines = $$(".ln", convo), wave = $("#wave");
