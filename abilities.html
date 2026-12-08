@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abilities · Kyro by Apex.OS</title>
+<meta name="description" content="Sixteen systems that run your day: voice everywhere, a morning briefing, inbox triage, watch alerts, private memory, research, screen pilot and more.">
+<meta name="author" content="Nazeem Mohamed">
+<meta name="google-site-verification" content="1N6a6pXKOEnvZiHcJRfrwycGcZPy123isndamWPTtgw" />
+<link rel="canonical" href="https://apex-os-sync.vercel.app/abilities">
+<meta name="theme-color" content="#04060b">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kyro by Apex.OS">
+<meta property="og:url" content="https://apex-os-sync.vercel.app/abilities">
+<meta property="og:title" content="Abilities · Kyro by Apex.OS">
+<meta property="og:description" content="Sixteen systems that run your day: voice everywhere, a morning briefing, inbox triage, watch alerts, private memory, research, screen pilot and more.">
+<meta property="og:image" content="https://apex-os-sync.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kyro standing in front of his energy core, under the words Apex.OS presents Kyro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Abilities · Kyro by Apex.OS">
+<meta name="twitter:description" content="Sixteen systems that run your day: voice everywhere, a morning briefing, inbox triage, watch alerts, private memory, research, screen pilot and more.">
+<meta name="twitter:image" content="https://apex-os-sync.vercel.app/og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/kyro.css?v=20261208">
+<style>
+.filt { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+.filt button { padding: 11px 18px; border-radius: 10px; border: 1px solid var(--line-2); background: rgba(9, 13, 21, .7); font: 500 12.5px/1 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--soft); transition: .2s; }
+.filt button:hover { border-color: var(--amber); color: #fff; }
+.filt button[aria-pressed="true"] { border-color: var(--amber); color: #ffe0bf; background: rgba(255, 120, 30, .14); }
+.systems { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.sys { padding: 26px; display: grid; grid-template-columns: 1fr; gap: 14px; scroll-margin-top: 100px; }
+.sys[hidden] { display: none; }
+.sys .hd { display: flex; align-items: center; gap: 14px; }
+.sys .num { font: 300 34px/1 var(--f-wide); color: #fff5ea; text-shadow: 0 0 14px rgba(255, 140, 40, .45); min-width: 48px; }
+.sys h2 { font: 600 24px/1.1 var(--f-body); }
+.sys .cat { margin-left: auto; font: 500 10.5px/1 var(--f-mono); letter-spacing: .22em; text-transform: uppercase; color: var(--cyan); }
+.sys .one { margin: 0; font-size: 17px; color: #fff; }
+.sys .more { margin: 0; color: var(--soft); font-weight: 300; font-size: 15.5px; }
+.sys .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.sys .ex { border-radius: 10px; border: 1px solid var(--line); background: rgba(4, 6, 11, .6); padding: 12px 14px; display: grid; gap: 6px; font-size: 15px; }
+.sys .ex div { display: grid; grid-template-columns: 54px 1fr; gap: 10px; }
+.sys .ex span { font: 500 10px/1.9 var(--f-mono); letter-spacing: .2em; color: var(--muted); }
+.sys .ex .k span { color: var(--amber); }
+.sys .ex .k p { color: #fff; }
+.sys .ex .d p { font: 400 12.5px/1.6 var(--f-mono); color: var(--cyan); }
+.sys .ex p { margin: 0; color: var(--soft); }
+.sys:target { border-color: var(--amber); box-shadow: 0 0 30px rgba(255, 130, 30, .18); }
+@media (max-width: 900px) { .systems { grid-template-columns: 1fr; } }
+.brains { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.brains div { padding: 22px; }
+.brains b { display: block; font: 600 18px/1.2 var(--f-body); margin-bottom: 6px; }
+.brains span { color: var(--soft); font-weight: 300; font-size: 15px; }
+@media (max-width: 900px) { .brains { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="space" aria-hidden="true"></canvas><div class="grid-bg" aria-hidden="true"></div>
+<header class="nav"><div class="wrap bar">
+  <a class="brand" href="/" aria-label="Kyro by Apex.OS, home"><span class="co"><b>Apex</b>.OS</span><span class="word">KYRO</span></a>
+  <nav aria-label="Main"><ul id="navlinks">
+    <li><a href="/">Home</a></li>
+    <li><a href="/kyro">Meet Kyro</a></li>
+    <li><a href="/live">Kyro Live</a></li>
+    <li><a href="/abilities" aria-current="page">Abilities</a></li>
+    <li><a href="/privacy">Privacy</a></li>
+    <li><a href="/creator">Creator</a></li>
+  </ul></nav>
+  <a class="btn pri sm cta" href="/creator#contact">Get Kyro</a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span></button>
+</div></header>
+<main id="main">
+<section class="page-hero" aria-labelledby="h">
+  <div class="wrap">
+    <div class="kicker">Abilities</div>
+    <h1 class="h1" id="h">Sixteen systems. <span class="glow">One mate running them.</span></h1>
+    <p class="lead">The character is the fun part. Underneath is a full assistant that runs your mail, your calendar, your research and your PC, with a check at every step and nothing sent, bought or deleted without your yes.</p>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="The sixteen systems">
+  <div class="wrap">
+    <div class="filt" role="group" aria-label="Filter systems">
+      <button type="button" aria-pressed="true" data-c="all">All 16</button>
+      <button type="button" aria-pressed="false" data-c="Everyday">Everyday</button>
+      <button type="button" aria-pressed="false" data-c="Work">Work</button>
+      <button type="button" aria-pressed="false" data-c="Knowledge">Knowledge</button>
+      <button type="button" aria-pressed="false" data-c="Control">Control</button>
+    </div>
+    <div class="systems">
+      <article class="sys panel rv" id="bridge" data-c="Everyday" style="--d:0.00s"><div class="hd"><span class="num">01</span><h2>Bridge</h2><span class="cat">Everyday</span></div><p class="one">Speak at your desk, call from your phone, or text him on Telegram. Same Kyro, everywhere.</p><p class="more">One Kyro, wherever you are: the wake word or push-to-talk at the desk, the console, a live voice link from your phone, or Telegram. He understands your voice in about 0.4 seconds.</p><div class="chips"><span class=chip><i></i>Wake word</span><span class=chip><i></i>Phone calls</span><span class=chip><i></i>Telegram</span></div><div class="ex" aria-label="Example"><div class=""><span>YOU</span><p>what's on today?</p></div><div class="k"><span>KYRO</span><p>Two meetings and a reminder at 15:00.</p></div></div></article>
+      <article class="sys panel rv" id="update" data-c="Everyday" style="--d:0.05s"><div class="hd"><span class="num">02</span><h2>Update</h2><span class="cat">Everyday</span></div><p class="one">Wake up to one voice note with your weather, your meetings and the emails that matter.</p><p class="more">Every morning at 08:00 a voice note reaches your phone in his natural voice: local weather, the day's schedule, urgent reminders and the things worth your focus.</p><div class="chips"><span class=chip><i></i>08:00 daily</span><span class=chip><i></i>Weather</span><span class=chip><i></i>Meetings</span></div><div class="ex" aria-label="Example"><div class="d"><span>LOG</span><p>briefing · 08:00 · 0:24</p></div><div class="k"><span>KYRO</span><p>26 degrees and clear. Two meetings, the first at half past nine.</p></div></div></article>
+      <article class="sys panel rv" id="inbox" data-c="Work" style="--d:0.00s"><div class="hd"><span class="num">03</span><h2>Inbox</h2><span class="cat">Work</span></div><p class="one">Your inbox, triaged. Scams caught, replies drafted in your voice, nothing sent without you.</p><p class="more">Sorts incoming Gmail into clear labels, flags urgent or suspicious messages and prepares reply drafts in your own style. He never sends on his own.</p><div class="chips"><span class=chip><i></i>Scam alerts</span><span class=chip><i></i>Reply drafts</span><span class=chip><i></i>Never sends alone</span></div><div class="ex" aria-label="Example"><div class="d"><span>LOG</span><p>&quot;Bank security&quot; -&gt; Suspicious</p></div><div class="k"><span>KYRO</span><p>Two replies drafted. Want to see them?</p></div></div></article>
+      <article class="sys panel rv" id="watch" data-c="Work" style="--d:0.05s"><div class="hd"><span class="num">04</span><h2>Watch</h2><span class="cat">Work</span></div><p class="one">Prices, news and storms on watch around the clock. He only speaks up when it counts.</p><p class="more">A background agent that watches news topics, price drops, page changes, feeds and severe weather, with short alerts only when it matters.</p><div class="chips"><span class=chip><i></i>Price drops</span><span class=chip><i></i>Page changes</span><span class=chip><i></i>Severe weather</span></div><div class="ex" aria-label="Example"><div class="d"><span>LOG</span><p>watch · price dropped below R2 000</p></div><div class="k"><span>KYRO</span><p>It's R1 845 now, boss. Want the link?</p></div></div></article>
+      <article class="sys panel rv" id="vault" data-c="Knowledge" style="--d:0.00s"><div class="hd"><span class="num">05</span><h2>Vault</h2><span class="cat">Knowledge</span></div><p class="one">A memory that keeps what matters and finds the exact page in your own documents.</p><p class="more">Persistent local memory: facts, preferences and your own documents. Ask a precise question and he answers with the source and the page.</p><div class="chips"><span class=chip><i></i>Memory</span><span class=chip><i></i>Your documents</span><span class=chip><i></i>Stays on your PC</span></div><div class="ex" aria-label="Example"><div class=""><span>YOU</span><p>when does my lease end?</p></div><div class="k"><span>KYRO</span><p>31 March, from lease.pdf page 2.</p></div></div></article>
+      <article class="sys panel rv" id="intel" data-c="Work" style="--d:0.05s"><div class="hd"><span class="num">06</span><h2>Intel</h2><span class="cat">Work</span></div><p class="one">Hand him a research job. He digs, cross-checks every source and reports back.</p><p class="more">Bigger research jobs run in the background: sources cross-checked, prices and numbers verified, contact details pulled, and a report sent back.</p><div class="chips"><span class=chip><i></i>Deep research</span><span class=chip><i></i>Fact checks</span><span class=chip><i></i>Reports</span></div><div class="ex" aria-label="Example"><div class=""><span>YOU</span><p>find three plumbers nearby</p></div><div class="k"><span>KYRO</span><p>Three found, numbers checked. Report sent to your phone.</p></div></div></article>
+      <article class="sys panel rv" id="relay" data-c="Knowledge" style="--d:0.00s"><div class="hd"><span class="num">07</span><h2>Relay</h2><span class="cat">Knowledge</span></div><p class="one">PC switched off? A cloud standby keeps answering, then hands everything back.</p><p class="more">A small standby in your own Google account answers messages and sends timed reminders while the PC is off, then hands everything back when it's on.</p><div class="chips"><span class=chip><i></i>Cloud standby</span><span class=chip><i></i>Reminders</span><span class=chip><i></i>Syncs back</span></div><div class="ex" aria-label="Example"><div class="d"><span>LOG</span><p>PC off · standby on</p></div><div class="k"><span>KYRO</span><p>Reminder sent at 15:00 as planned.</p></div></div></article>
+      <article class="sys panel rv" id="mobile" data-c="Everyday" style="--d:0.05s"><div class="hd"><span class="num">08</span><h2>Mobile</h2><span class="cat">Everyday</span></div><p class="one">The full Kyro in your pocket, on a private link only your devices can see.</p><p class="more">A private phone app linked to your PC over an encrypted network only your devices are on: talk to him, see what he's doing, and get his alerts wherever you are.</p><div class="chips"><span class=chip><i></i>Phone app</span><span class=chip><i></i>Live voice</span><span class=chip><i></i>Encrypted link</span></div><div class="ex" aria-label="Example"><div class=""><span>YOU</span><p>what's on today?</p></div><div class="k"><span>KYRO</span><p>Two meetings and a call at 14:00.</p></div></div></article>
+      <article class="sys panel rv" id="instinct" data-c="Work" style="--d:0.00s"><div class="hd"><span class="num">09</span><h2>Instinct</h2><span class="cat">Work</span></div><p class="one">He notices what needs you before you think to ask, and gets quieter as he learns you.</p><p class="more">Unanswered emails, follow-ups that went quiet, meetings with no location and calendar clashes. Message types you ignore are dropped, so he gets quieter and sharper.</p><div class="chips"><span class=chip><i></i>Waiting replies</span><span class=chip><i></i>Clashes</span><span class=chip><i></i>Learns from taps</span></div><div class="ex" aria-label="Example"><div class="d"><span>LOG</span><p>needs you · 12:30</p></div><div class="k"><span>KYRO</span><p>A supplier has waited 3 days. Draft a reply?</p></div></div></article>
+      <article class="sys panel rv" id="learns" data-c="Knowledge" style="--d:0.05s"><div class="hd"><span class="num">10</span><h2>Learns</h2><span class="cat">Knowledge</span></div><p class="one">Studies on his own every day and keeps only the facts that pass a second check.</p><p class="more">A curiosity engine that fills its own knowledge gaps every day. Facts are double-checked against the sources before he keeps them.</p><div class="chips"><span class=chip><i></i>Self-study</span><span class=chip><i></i>Fact-checked</span><span class=chip><i></i>Weekly report</span></div><div class="ex" aria-label="Example"><div class="d"><span>LOG</span><p>learned overnight · 5 sources</p></div><div class="k"><span>KYRO</span><p>AARTO phase 2 is live in Durban since 1 July.</p></div></div></article>
+      <article class="sys panel rv" id="command" data-c="Everyday" style="--d:0.00s"><div class="hd"><span class="num">11</span><h2>Command</h2><span class="cat">Everyday</span></div><p class="one">One sentence and your whole work setup opens, laid out exactly how you like it.</p><p class="more">Opens anything by name, saves your usual layout as a set, lets you watch him research live, and opens maps for directions.</p><div class="chips"><span class=chip><i></i>App sets</span><span class=chip><i></i>Maps</span><span class=chip><i></i>Music</span></div><div class="ex" aria-label="Example"><div class=""><span>YOU</span><p>let's get to work</p></div><div class="k"><span>KYRO</span><p>Opening your work set. Still today: a call at 14:00.</p></div></div></article>
+      <article class="sys panel rv" id="autonomy" data-c="Control" style="--d:0.05s"><div class="hd"><span class="num">12</span><h2>Autonomy</h2><span class="cat">Control</span></div><p class="one">You hold the leash. Ask first, act and tell, or handle it quietly, area by area.</p><p class="more">Each area has its own dial: ask first, act and tell you, or act quietly with an evening receipt. Anything he did alone can be undone.</p><div class="chips"><span class=chip><i></i>Ask / tell / auto</span><span class=chip><i></i>Undo</span><span class=chip><i></i>Evening receipt</span></div><div class="ex" aria-label="Example"><div class="d"><span>LOG</span><p>calendar: ask · files: tell · drafts: auto</p></div><div class="k"><span>KYRO</span><p>Done on my own today: 4 things. Undo any?</p></div></div></article>
+      <article class="sys panel rv" id="hands" data-c="Control" style="--d:0.00s"><div class="hd"><span class="num">13</span><h2>Hands</h2><span class="cat">Control</span></div><p class="one">Point, pinch and fling windows across screens. Your hands become the mouse.</p><p class="more">Point to move the pointer, pinch to click, make a fist to move a window, swipe to throw it to the next screen. Trained to your own hand; no picture leaves the PC.</p><div class="chips"><span class=chip><i></i>Point &amp; pinch</span><span class=chip><i></i>Move windows</span><span class=chip><i></i>Camera stays local</span></div><div class="ex" aria-label="Example"><div class=""><span>YOU</span><p>gesture mode</p></div><div class="k"><span>KYRO</span><p>Gestures on. Make a fist to grab a window.</p></div></div></article>
+      <article class="sys panel rv" id="pilot" data-c="Work" style="--d:0.05s"><div class="hd"><span class="num">14</span><h2>Pilot</h2><span class="cat">Work</span></div><p class="one">He takes the mouse and keyboard, checks every step on screen, and never touches your bank.</p><p class="more">Explains what's on your screen when you ask, then works any program for you, checking the screen after each step. Simple jobs take about 6 seconds. Banking and password windows are never sent to any AI.</p><div class="chips"><span class=chip><i></i>Reads the screen</span><span class=chip><i></i>Checks each step</span><span class=chip><i></i>Asks first</span></div><div class="ex" aria-label="Example"><div class=""><span>YOU</span><p>open Calculator and work out 128 times 46</p></div><div class="k"><span>KYRO</span><p>5 888. Done in 5.8 seconds.</p></div></div></article>
+      <article class="sys panel rv" id="evolve" data-c="Knowledge" style="--d:0.00s"><div class="hd"><span class="num">15</span><h2>Evolve</h2><span class="cat">Knowledge</span></div><p class="one">He checks himself every morning, repairs his own faults, and learns how you write.</p><p class="more">A self-test every morning, a repair system that finds and fixes his own faults, saved versions so any change can be rolled back, and a writing style that learns from your own emails.</p><div class="chips"><span class=chip><i></i>Self-test</span><span class=chip><i></i>Self-repair</span><span class=chip><i></i>Writes like you</span></div><div class="ex" aria-label="Example"><div class="d"><span>LOG</span><p>self-test · 07:50 · all clear</p></div><div class="k"><span>KYRO</span><p>All systems checked. Ready when you are, boss.</p></div></div></article>
+      <article class="sys panel rv" id="guardian" data-c="Control" style="--d:0.05s"><div class="hd"><span class="num">16</span><h2>Guardian</h2><span class="cat">Control</span></div><p class="one">Crash, freeze or outage, a watchdog brings him back and tells you exactly what happened.</p><p class="more">He's ready within seconds of starting. A watchdog restarts him after a crash or freeze and tells you why, and a backup AI takes over if the main one is busy.</p><div class="chips"><span class=chip><i></i>Watchdog</span><span class=chip><i></i>Backup AI</span><span class=chip><i></i>Self-test</span></div><div class="ex" aria-label="Example"><div class="d"><span>LOG</span><p>crash detected · restarting</p></div><div class="k"><span>KYRO</span><p>Back in 20 seconds. Here's what happened.</p></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-labelledby="br-h">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="kicker">Under the hood</div><h2 class="h2" id="br-h">Several brains, <span class="cy">working as one.</span></h2><p class="lead">Kyro picks the right brain for each job, and keeps working when one of them is down.</p></div>
+    <div class="brains">
+      <div class="panel rv"><b>Quick brain</b><span>Instant answers for small talk and quick questions.</span></div>
+      <div class="panel rv" style="--d:.04s"><b>Main brain</b><span>Tools, plans and the bigger jobs.</span></div>
+      <div class="panel rv" style="--d:.08s"><b>Local brain</b><span>Runs on your PC itself, even with no internet.</span></div>
+      <div class="panel rv" style="--d:.12s"><b>His ears</b><span>The "Hey Kyro" wake word and voice detection, all on your PC.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Next">
+  <div class="wrap"><div class="band panel br rv">
+    <div><div class="kicker">Private by design</div><h2 class="h2">All of it on <span class="glow">your PC.</span></h2><p class="lead" style="margin-top:12px">Your memory, documents and keys stay with you. Read exactly what he touches in the privacy policy.</p></div>
+    <div class="acts"><a class="btn pri" href="/privacy">Privacy policy</a><a class="btn ghost" href="/live">Kyro Live</a></div>
+  </div></div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div class="about"><a class="brand" href="/" aria-label="Kyro by Apex.OS, home"><span class="co"><b>Apex</b>.OS</span><span class="word">KYRO</span></a>
+      <p>Kyro is a private AI companion that lives on your own PC. Designed and built by Apex.OS in Durban, South Africa.</p></div>
+    <div><h4>Kyro</h4><ul><li><a href="/kyro">Meet Kyro</a></li><li><a href="/kyro#moves">His moves</a></li><li><a href="/live">Kyro Live</a></li><li><a href="/abilities">Abilities</a></li></ul></div>
+    <div><h4>Trust</h4><ul><li><a href="/#privacy">How your data stays yours</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/#faq">Questions</a></li></ul></div>
+    <div><h4>Apex.OS</h4><ul><li><a href="/creator">The creator</a></li><li><a href="/creator#story">The story</a></li><li><a href="/creator#contact">Get in touch</a></li></ul></div>
+  </div>
+  <div class="legal"><span>&copy; 2026 Apex.OS &middot; Kyro is a product of Apex.OS</span><span>Built for one owner &middot; Durban</span></div>
+</div></footer>
+<script src="/kyro.js?v=20261208"></script>
+<script>
+(() => {
+  const { $$ } = window.KYRO;
+  $$(".filt button").forEach(b => b.addEventListener("click", () => {
+    $$(".filt button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    $$(".sys").forEach(s => s.hidden = !(b.dataset.c === "all" || s.dataset.c === b.dataset.c));
+  }));
+})();
+</script>
+</body>
+</html>

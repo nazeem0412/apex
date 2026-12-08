@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The creator · Kyro by Apex.OS</title>
+<meta name="description" content="Nazeem Mohamed, founder of Apex.OS and creator of Kyro: the story from a voice experiment called Jarvis to Kyro.">
+<meta name="author" content="Nazeem Mohamed">
+<meta name="google-site-verification" content="1N6a6pXKOEnvZiHcJRfrwycGcZPy123isndamWPTtgw" />
+<link rel="canonical" href="https://apex-os-sync.vercel.app/creator">
+<meta name="theme-color" content="#04060b">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kyro by Apex.OS">
+<meta property="og:url" content="https://apex-os-sync.vercel.app/creator">
+<meta property="og:title" content="The creator · Kyro by Apex.OS">
+<meta property="og:description" content="Nazeem Mohamed, founder of Apex.OS and creator of Kyro: the story from a voice experiment called Jarvis to Kyro.">
+<meta property="og:image" content="https://apex-os-sync.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kyro standing in front of his energy core, under the words Apex.OS presents Kyro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The creator · Kyro by Apex.OS">
+<meta name="twitter:description" content="Nazeem Mohamed, founder of Apex.OS and creator of Kyro: the story from a voice experiment called Jarvis to Kyro.">
+<meta name="twitter:image" content="https://apex-os-sync.vercel.app/og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/kyro.css?v=20261208">
+<style>
+.cr { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(30px, 5vw, 70px); align-items: center; }
+.cr .lead + p { color: var(--soft); font-weight: 300; max-width: 62ch; margin-top: 16px; }
+.quote { margin: 30px 0 0; padding: 22px 26px; border-left: 2px solid var(--amber); background: rgba(255, 120, 30, .05); border-radius: 0 12px 12px 0; font: 300 19px/1.5 var(--f-body); color: #fff; }
+.quote cite { display: block; margin-top: 12px; font: 500 11px/1 var(--f-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); font-style: normal; }
+.badge { padding: 30px; position: relative; overflow: hidden; }
+.badge .core { position: absolute; right: -30%; top: -30%; width: 90%; opacity: .5; }
+.badge > * { position: relative; }
+.badge .mono2 { width: 92px; height: 92px; border-radius: 22px; display: grid; place-items: center; font: 300 38px/1 var(--f-wide); letter-spacing: .08em; color: #fff5ea; border: 1px solid rgba(255, 159, 28, .55); background: linear-gradient(145deg, rgba(255, 159, 28, .18), rgba(63, 216, 255, .08)); text-shadow: 0 0 14px rgba(255, 140, 40, .7); box-shadow: 0 0 30px rgba(255, 130, 30, .2); }
+.badge .nm { margin-top: 22px; font: 600 30px/1.1 var(--f-body); }
+.badge .role { margin-top: 6px; font: 500 12px/1.5 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--amber); }
+.badge .rows { margin-top: 24px; display: grid; gap: 10px; border-top: 1px solid var(--line); padding-top: 18px; }
+.badge .rows div { display: flex; justify-content: space-between; gap: 12px; font-size: 15px; }
+.badge .rows span { color: var(--muted); font: 500 11px/1.9 var(--f-mono); letter-spacing: .18em; text-transform: uppercase; }
+.badge .live { color: var(--cyan); } .badge .live::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 8px var(--cyan); animation: blink 1.4s steps(1) infinite; }
+@keyframes blink { 50% { opacity: .2; } }
+.badge .sig { margin-top: 22px; font: italic 300 26px/1 var(--f-body); color: rgba(255, 224, 191, .75); }
+@media (max-width: 900px) { .cr { grid-template-columns: 1fr; } }
+.nums { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.nums div { padding: 24px 18px; text-align: center; }
+.nums b { display: block; font: 300 clamp(34px, 4vw, 48px)/1 var(--f-wide); color: #fff5ea; text-shadow: 0 0 16px rgba(255, 140, 40, .45); }
+.nums span { display: block; margin-top: 10px; font: 500 11px/1.3 var(--f-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+@media (max-width: 900px) { .nums { grid-template-columns: repeat(2, 1fr); } .nums div:last-child { grid-column: 1 / -1; } }
+.tl { list-style: none; margin: 0; padding: 0 0 0 28px; position: relative; display: grid; gap: 18px; }
+.tl::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--cyan), var(--amber)); opacity: .6; }
+.tl li { position: relative; padding: 18px 22px; }
+.tl li::before { content: ""; position: absolute; left: -27px; top: 24px; width: 12px; height: 12px; border-radius: 50%; background: var(--ink); border: 2px solid var(--cyan); box-shadow: 0 0 10px rgba(63, 216, 255, .6); }
+.tl li.hot::before { border-color: var(--amber); background: var(--amber); box-shadow: 0 0 14px var(--amber); }
+.tl time { font: 500 11.5px/1 var(--f-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--cyan); }
+.tl li.hot time { color: var(--amber); }
+.tl b { display: block; margin: 8px 0 4px; font: 600 19px/1.25 var(--f-body); }
+.tl span { color: var(--soft); font-weight: 300; font-size: 15.5px; }
+.contact { display: grid; grid-template-columns: 1fr auto; gap: 30px; align-items: center; padding: clamp(30px, 5vw, 56px); scroll-margin-top: 100px; }
+.contact .links { display: grid; gap: 10px; }
+.contact .links a { display: grid; gap: 4px; padding: 14px 18px; border-radius: 12px; border: 1px solid var(--line-2); text-decoration: none; transition: .2s; }
+.contact .links a:hover { border-color: var(--amber); background: rgba(255, 120, 30, .08); }
+.contact .links span { font: 500 10.5px/1 var(--f-mono); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+@media (max-width: 800px) { .contact { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="space" aria-hidden="true"></canvas><div class="grid-bg" aria-hidden="true"></div>
+<header class="nav"><div class="wrap bar">
+  <a class="brand" href="/" aria-label="Kyro by Apex.OS, home"><span class="co"><b>Apex</b>.OS</span><span class="word">KYRO</span></a>
+  <nav aria-label="Main"><ul id="navlinks">
+    <li><a href="/">Home</a></li>
+    <li><a href="/kyro">Meet Kyro</a></li>
+    <li><a href="/live">Kyro Live</a></li>
+    <li><a href="/abilities">Abilities</a></li>
+    <li><a href="/privacy">Privacy</a></li>
+    <li><a href="/creator" aria-current="page">Creator</a></li>
+  </ul></nav>
+  <a class="btn pri sm cta" href="/creator#contact">Get Kyro</a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span></button>
+</div></header>
+<main id="main">
+<section class="page-hero" aria-labelledby="h">
+  <div class="wrap cr">
+    <div>
+      <div class="kicker">The creator</div>
+      <h1 class="h1" id="h">Designed &amp; built by <span class="glow">Nazeem Mohamed.</span></h1>
+      <p class="lead" style="margin-top:22px">Founder of Apex.OS and the creator of Kyro. It started with one stubborn question: why should the assistant that knows your whole life live on somebody else's computer?</p>
+      <p>Nazeem answered it by building his own, and then giving it a personality worth having around. He designed and engineered every layer himself: the voice that understands you in under half a second, the memory that reads your own documents, the sixteen systems that run your day, the safety rails that keep every decision in your hands, and now Kyro, the character who walks your desktop and treats you like his best mate.</p>
+      <blockquote class="quote">Built out of a demand for true data ownership, it turns private desktop hardware into an intelligence unit, with low-latency voice control, structured system automation and privacy by design.<cite>Nazeem Mohamed, on why Apex.OS exists</cite></blockquote>
+    </div>
+    <div class="badge panel br rv" aria-label="Creator card">
+      <div class="core" data-core data-state="idle" data-radius=".26" aria-hidden="true"></div>
+      <div class="mono2" aria-hidden="true">NM</div>
+      <div class="nm">Nazeem Mohamed</div>
+      <div class="role">Founder &middot; Apex.OS<br>Creator &middot; Kyro</div>
+      <div class="rows">
+        <div><span>Based</span><b>Durban, South Africa</b></div>
+        <div><span>First build</span><b>21.08.2026</b></div>
+        <div><span>Kyro born</span><b>07.12.2026</b></div>
+        <div><span>Status</span><b class="live">Building</b></div>
+      </div>
+      <div class="sig" aria-hidden="true">Nazeem Mohamed</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:10px" aria-label="The build in numbers">
+  <div class="wrap nums">
+    <div class="panel rv"><b data-days>110</b><span>days of building</span></div>
+    <div class="panel rv" style="--d:.04s"><b data-to="160" data-suffix="+">160+</b><span>tools written</span></div>
+    <div class="panel rv" style="--d:.08s"><b data-to="16">16</b><span>systems shipped</span></div>
+    <div class="panel rv" style="--d:.12s"><b data-to="17">17</b><span>live moves for Kyro</span></div>
+    <div class="panel rv" style="--d:.16s"><b>1</b><span>person behind it all</span></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-labelledby="wd-h">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="kicker">What he does</div><h2 class="h2" id="wd-h">Private AI, <span class="am">with a personality.</span></h2></div>
+    <div class="cards">
+      <article class="card panel rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Builds private AI</h3><p>Assistants that run on your own machine, so your memory, documents and keys never become someone else's data.</p></article>
+      <article class="card panel rv" style="--d:.05s"><div class="ic c"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div><h3>Designs characters</h3><p>Kyro's look, voice, moods and moves, so the help you get comes from someone you actually like having around.</p></article>
+      <article class="card panel rv" style="--d:.1s"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Designs for trust</h3><p>Ask-first rules, a kill switch, one-tap undo and a password for the riskiest actions, built in from day one.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="story" aria-labelledby="tl-h" style="padding-top:0">
+  <div class="wrap" style="max-width:860px">
+    <div class="sec-head rv"><div class="kicker">The build, so far</div><h2 class="h2" id="tl-h">From Jarvis <span class="glow">to Kyro.</span></h2></div>
+    <ol class="tl">
+      <li class="panel rv"><time>21 Aug 2026</time><b>First light</b><span>The first build: a text brain that could already use tools.</span></li>
+      <li class="panel rv"><time>21 Sep</time><b>He gets a name</b><span>A wake word, a voice, and the name Jarvis.</span></li>
+      <li class="panel rv"><time>8 Oct</time><b>Twelve in a day</b><span>Inbox autopilot, Watch, memory, errands, standby and more, all shipped in one day.</span></li>
+      <li class="panel rv"><time>20 Oct</time><b>He steps onto the desktop</b><span>The first companion: he walks, perches, plays and catches files.</span></li>
+      <li class="panel rv"><time>29 Oct</time><b>Jarvis becomes Apex</b><span>A new name, plus hand-gesture control.</span></li>
+      <li class="panel rv"><time>Nov</time><b>Sharper, faster, his own voice</b><span>Several AI brains working as one, a natural voice, and a screen pilot that clicks for you.</span></li>
+      <li class="panel rv hot"><time>7 Dec</time><b>Kyro is born</b><span>A full remodel: a character with spiky hair and a glowing hoodie, a new HUD with an energy core, a brighter voice and a personality of his own, with friendship levels.</span></li>
+      <li class="panel rv hot"><time>8 Dec</time><b>Apex.OS presents Kyro</b><span>Apex becomes the company and Kyro its product. Kyro Live ships seventeen desktop moves in three waves, and Kyro gets his own wake word: "Hey Kyro".</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Get in touch">
+  <div class="wrap"><div class="contact panel br rv" id="contact">
+    <div><div class="kicker">Get in touch</div><h2 class="h2">Want Kyro <span class="glow">on your PC?</span></h2><p class="lead" style="margin-top:12px">Kyro is built for one owner at a time. Copies are by invitation only, each locked to a single PC. Start the conversation.</p></div>
+    <div class="links"><a href="mailto:nazeemmohamed488@gmail.com"><span>Email</span>nazeemmohamed488@gmail.com</a><a href="/privacy"><span>Legal</span>Privacy policy</a></div>
+  </div></div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div class="about"><a class="brand" href="/" aria-label="Kyro by Apex.OS, home"><span class="co"><b>Apex</b>.OS</span><span class="word">KYRO</span></a>
+      <p>Kyro is a private AI companion that lives on your own PC. Designed and built by Apex.OS in Durban, South Africa.</p></div>
+    <div><h4>Kyro</h4><ul><li><a href="/kyro">Meet Kyro</a></li><li><a href="/kyro#moves">His moves</a></li><li><a href="/live">Kyro Live</a></li><li><a href="/abilities">Abilities</a></li></ul></div>
+    <div><h4>Trust</h4><ul><li><a href="/#privacy">How your data stays yours</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/#faq">Questions</a></li></ul></div>
+    <div><h4>Apex.OS</h4><ul><li><a href="/creator">The creator</a></li><li><a href="/creator#story">The story</a></li><li><a href="/creator#contact">Get in touch</a></li></ul></div>
+  </div>
+  <div class="legal"><span>&copy; 2026 Apex.OS &middot; Kyro is a product of Apex.OS</span><span>Built for one owner &middot; Durban</span></div>
+</div></footer>
+<script src="/kyro.js?v=20261208"></script>
+</body>
+</html>

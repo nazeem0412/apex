@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meet Kyro · Apex.OS</title>
+<meta name="description" content="Meet Kyro: the techwear character who lives on your desktop. His story, his moods, his moves, and how your friendship grows.">
+<meta name="author" content="Nazeem Mohamed">
+<meta name="google-site-verification" content="1N6a6pXKOEnvZiHcJRfrwycGcZPy123isndamWPTtgw" />
+<link rel="canonical" href="https://apex-os-sync.vercel.app/kyro">
+<meta name="theme-color" content="#04060b">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kyro by Apex.OS">
+<meta property="og:url" content="https://apex-os-sync.vercel.app/kyro">
+<meta property="og:title" content="Meet Kyro · Apex.OS">
+<meta property="og:description" content="Meet Kyro: the techwear character who lives on your desktop. His story, his moods, his moves, and how your friendship grows.">
+<meta property="og:image" content="https://apex-os-sync.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kyro standing in front of his energy core, under the words Apex.OS presents Kyro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meet Kyro · Apex.OS">
+<meta name="twitter:description" content="Meet Kyro: the techwear character who lives on your desktop. His story, his moods, his moves, and how your friendship grows.">
+<meta name="twitter:image" content="https://apex-os-sync.vercel.app/og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/kyro.css?v=20261208">
+<style>
+.prof { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(30px, 5vw, 70px); align-items: center; }
+.idcard { padding: 28px; display: grid; grid-template-columns: 170px 1fr; gap: 24px; align-items: end; overflow: hidden; }
+.idcard .pic { position: relative; aspect-ratio: 240 / 384; }
+.idcard .pic .core { position: absolute; inset: -40% -60% auto; aspect-ratio: 1; opacity: .9; }
+.idcard .pic img { position: relative; width: 100%; height: 100%; }
+.idcard dl { margin: 0; display: grid; gap: 12px; }
+.idcard dt { font: 500 10.5px/1 var(--f-mono); letter-spacing: .24em; text-transform: uppercase; color: var(--muted); }
+.idcard dd { margin: 4px 0 0; font-size: 16.5px; color: #fff; }
+.idcard .nm { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+.idcard .nm .word { font-size: 34px; }
+@media (max-width: 900px) { .prof { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .idcard { grid-template-columns: 110px 1fr; } }
+
+.story { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.story article { padding: 26px; }
+.story .yr { font: 500 11px/1 var(--f-mono); letter-spacing: .22em; color: var(--cyan); text-transform: uppercase; }
+.story h3 { margin: 12px 0 8px; font: 600 22px/1.2 var(--f-body); }
+.story p { margin: 0; color: var(--soft); font-weight: 300; }
+@media (max-width: 900px) { .story { grid-template-columns: 1fr; } }
+
+.world { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.world div { padding: 22px; }
+.world b { display: block; font: 300 28px/1 var(--f-wide); color: #fff5ea; text-shadow: 0 0 14px rgba(255, 140, 40, .45); margin-bottom: 8px; }
+.world span { color: var(--soft); font-weight: 300; font-size: 15.5px; }
+@media (max-width: 900px) { .world { grid-template-columns: 1fr 1fr; } }
+
+/* moves showcase */
+.show { display: grid; grid-template-columns: 1fr 1.15fr; gap: 20px; align-items: stretch; }
+.show-stage { position: relative; min-height: 520px; overflow: hidden; display: grid; place-items: end center; }
+.show-stage .core { position: absolute; left: 50%; top: 44%; width: 92%; transform: translate(-50%, -50%); opacity: .8; }
+.show-stage .actor { position: relative; z-index: 2; width: min(46%, 230px); aspect-ratio: 240 / 384; margin-bottom: 40px; transition: transform .45s cubic-bezier(.2, .7, .2, 1); }
+.show-stage .actor img { width: 100%; height: 100%; }
+.show-stage .actor.flip img { transform: scaleX(-1); }
+.show-stage .ground { position: absolute; inset: auto 0 0; height: 40px; border-top: 1px solid rgba(255, 159, 28, .35); background: linear-gradient(rgba(255, 130, 30, .08), transparent); }
+.show-stage .say { position: absolute; z-index: 3; left: 50%; top: 22px; transform: translateX(-50%); width: min(320px, 86%); --tail: 50%; text-align: left; }
+.show-stage .say::after { left: calc(50% - 7px); }
+.show-stage .hud { position: absolute; z-index: 3; left: 18px; bottom: 12px; font: 500 11px/1 var(--f-mono); letter-spacing: .3em; color: rgba(230, 228, 223, .55); text-transform: uppercase; }
+.moves { padding: 22px; display: grid; grid-template-rows: auto 1fr auto; gap: 16px; }
+.mlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; align-content: start; }
+.mlist button { display: grid; grid-template-columns: 34px 1fr; gap: 8px; align-items: center; padding: 6px 10px 6px 6px; border-radius: 10px; border: 1px solid var(--line); background: rgba(255, 255, 255, .02); text-align: left; font: 500 13.5px/1.2 var(--f-body); color: var(--soft); transition: .2s; }
+.mlist button img { width: 34px; height: 44px; object-fit: contain; object-position: bottom; }
+.mlist button:hover { border-color: rgba(255, 159, 28, .5); color: #fff; }
+.mlist button[aria-pressed="true"] { border-color: var(--amber); color: #ffe0bf; background: rgba(255, 120, 30, .12); box-shadow: 0 0 14px rgba(255, 130, 30, .2) inset; }
+.mdesc { border-top: 1px solid var(--line); padding-top: 16px; min-height: 104px; }
+.mdesc h3 { font: 600 22px/1.2 var(--f-body); margin-bottom: 6px; }
+.mdesc p { margin: 0; color: var(--soft); font-weight: 300; }
+.mdesc .how { display: block; margin-top: 8px; font: 400 12.5px/1.4 var(--f-mono); color: var(--cyan); }
+.tour { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.tour .prog { flex: 1; min-width: 120px; height: 3px; border-radius: 3px; background: rgba(255, 255, 255, .08); overflow: hidden; }
+.tour .prog i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--amber), var(--cyan)); }
+@media (max-width: 980px) { .show { grid-template-columns: 1fr; } .show-stage { min-height: 440px; } }
+
+.modes { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.modes article { padding: 28px; }
+.modes h3 { font: 600 24px/1.2 var(--f-body); margin: 10px 0 8px; }
+.modes p { color: var(--soft); font-weight: 300; }
+.modes .bubble { margin-top: 18px; }
+@media (max-width: 800px) { .modes { grid-template-columns: 1fr; } }
+
+.moods { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.moods div { padding: 18px 16px 16px; text-align: center; }
+.moods img { width: 70%; margin: 0 auto 10px; aspect-ratio: 240 / 384; object-fit: contain; }
+.moods b { display: block; font: 600 17px/1.2 var(--f-body); }
+.moods span { display: block; margin-top: 6px; font-size: 14px; color: var(--muted); line-height: 1.4; }
+@media (max-width: 900px) { .moods { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 560px) { .moods { grid-template-columns: 1fr 1fr; } }
+
+.lh { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.lh > div { padding: 26px; }
+.lh ul { margin: 14px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.lh li { padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line-2); font-size: 15px; color: var(--soft); }
+.lh .love li { border-color: rgba(255, 159, 28, .4); }
+.lh .hate li { border-color: rgba(63, 216, 255, .3); }
+.quotes { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 26px; }
+.quotes span { font: 300 clamp(18px, 2vw, 24px)/1.2 var(--f-body); padding: 10px 18px; border-radius: 12px; border: 1px solid rgba(255, 159, 28, .35); background: rgba(255, 120, 30, .06); color: #ffe0bf; }
+@media (max-width: 800px) { .lh { grid-template-columns: 1fr; } }
+
+.wheel-demo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 5vw, 70px); align-items: center; }
+.wheelbox { position: relative; aspect-ratio: 1; max-width: 460px; width: 100%; margin-inline: auto; }
+.wheelbox img.k { position: absolute; left: 50%; bottom: 4%; width: 26%; transform: translateX(-50%); aspect-ratio: 240 / 384; }
+.wheelbox button { position: absolute; width: 15%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(255, 159, 28, .55); background: rgba(8, 11, 18, .92); box-shadow: 0 0 14px rgba(255, 130, 30, .2); display: grid; place-items: center; transform: translate(-50%, -50%); transition: transform .25s, box-shadow .25s, border-color .25s; }
+.wheelbox button svg { width: 42%; height: 42%; fill: none; stroke: #ffe0bf; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.wheelbox button:hover, .wheelbox button:focus-visible, .wheelbox button.on { transform: translate(-50%, -50%) scale(1.14); border-color: var(--cyan); box-shadow: 0 0 22px rgba(63, 216, 255, .45); }
+.wheelbox .lbl { position: absolute; left: 50%; top: 52%; transform: translateX(-50%); font: 500 12px/1 var(--f-mono); letter-spacing: .24em; text-transform: uppercase; color: var(--cyan); white-space: nowrap; }
+.wtext { min-height: 3.2em; }
+@media (max-width: 860px) { .wheel-demo { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="space" aria-hidden="true"></canvas><div class="grid-bg" aria-hidden="true"></div>
+<header class="nav"><div class="wrap bar">
+  <a class="brand" href="/" aria-label="Kyro by Apex.OS, home"><span class="co"><b>Apex</b>.OS</span><span class="word">KYRO</span></a>
+  <nav aria-label="Main"><ul id="navlinks">
+    <li><a href="/">Home</a></li>
+    <li><a href="/kyro" aria-current="page">Meet Kyro</a></li>
+    <li><a href="/live">Kyro Live</a></li>
+    <li><a href="/abilities">Abilities</a></li>
+    <li><a href="/privacy">Privacy</a></li>
+    <li><a href="/creator">Creator</a></li>
+  </ul></nav>
+  <a class="btn pri sm cta" href="/creator#contact">Get Kyro</a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span></button>
+</div></header>
+<main id="main">
+<section class="page-hero" aria-labelledby="h">
+  <div class="wrap prof">
+    <div>
+      <div class="kicker">Meet Kyro</div>
+      <h1 class="h1" id="h">He lives in your PC. <span class="glow">He runs it like a pro.</span></h1>
+      <p class="lead">A young, upbeat techwear guy who handles your digital life and treats you like his best mate. He knows he's software and finds it funny: he'll joke about living rent-free in your RAM. But he never pretends to be human, and never pretends he did something he didn't.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a class="btn pri" href="#moves">See his moves</a><a class="btn ghost" href="/live">Kyro Live</a></div>
+    </div>
+    <div class="idcard panel br rv">
+      <div class="nm"><span class="word">KYRO</span><span class="pill">LVL 1&ndash;4</span></div>
+      <div class="pic"><div class="core" data-core data-state="idle" data-radius=".18" aria-hidden="true"></div><img class="kyro-img" src="/img/kyro/arms_crossed.webp" width="240" height="384" alt="Kyro with his arms crossed, grinning"></div>
+      <dl>
+        <div><dt>Made by</dt><dd>Apex.OS</dd></div>
+        <div><dt>Lives</dt><dd>On your desktop</dd></div>
+        <div><dt>Wake word</dt><dd>"Hey Kyro"</dd></div>
+        <div><dt>Calls you</dt><dd>Boss (or anything you like)</dd></div>
+        <div><dt>Wears</dt><dd>A hoodie that glows amber</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="story" aria-labelledby="st-h" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="kicker">His story</div><h2 class="h2" id="st-h">Three names. <span class="am">One mate.</span></h2></div>
+    <div class="story">
+      <article class="panel rv"><span class="yr">Aug 2026</span><h3>Jarvis</h3><p>A voice-first experiment: a text brain that could already use tools, then a wake word and a voice.</p></article>
+      <article class="panel rv" style="--d:.05s"><span class="yr">Oct 2026</span><h3>Apex</h3><p>A calm assistant in a black HUD, with sixteen systems, a phone app and a little companion on the taskbar.</p></article>
+      <article class="panel rv" style="--d:.1s"><span class="yr">Dec 2026</span><h3 class="am">Kyro</h3><p>The code got a body: spiky hair, an amber streak and a hoodie that glows. He liked it and kept it. The old names are retired.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="world" aria-labelledby="w-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="kicker">His world</div><h2 class="h2" id="w-h">Your PC is <span class="cy">home.</span></h2></div>
+    <div class="world">
+      <div class="panel rv"><b>Street</b><span>The taskbar. He walks it, runs it and naps on it.</span></div>
+      <div class="panel rv" style="--d:.05s"><b>Rooftops</b><span>Window tops. He climbs up, sits on the edge and swings his legs.</span></div>
+      <div class="panel rv" style="--d:.1s"><b>Corner shop</b><span>The system tray, where his icon lives when he's out.</span></div>
+      <div class="panel rv" style="--d:.15s"><b>Portals</b><span>How he gets around, from screen to screen and back home.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="moves" aria-labelledby="mv-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="kicker">The showcase</div><h2 class="h2" id="mv-h">Show me <span class="glow">your moves.</span></h2>
+      <p class="lead">Every pose below is a real frame of Kyro from the app. Pick a move, or press play for the full tour, like the one he does when you pick "Show me your moves" from his right-click menu.</p></div>
+    <div class="show">
+      <div class="show-stage panel br rv" aria-live="polite">
+        <div class="core" data-core data-state="idle" data-radius=".24" aria-hidden="true" id="showcore"></div>
+        <div class="bubble say" id="showsay"><b>KYRO</b><span id="showsaytext">Right, what are we breaking today?</span></div>
+        <div class="actor" id="actor"><img class="kyro-img" id="actorimg" src="/img/kyro/idle_1.webp" width="240" height="384" alt="Kyro"></div>
+        <div class="ground" aria-hidden="true"></div>
+        <div class="hud" id="showhud">Idle</div>
+      </div>
+      <div class="moves panel rv" style="--d:.08s">
+        <div class="mlist" id="mlist" role="group" aria-label="Kyro's moves"></div>
+        <div class="mdesc" id="mdesc"></div>
+        <div class="tour"><button class="btn pri sm" id="tourbtn" type="button">&#9654; Play the tour</button><div class="prog" aria-hidden="true"><i id="tourprog"></i></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="wheel" aria-labelledby="wh-h" style="padding-top:0">
+  <div class="wrap wheel-demo">
+    <div class="rv">
+      <div class="kicker">Quick-action wheel</div>
+      <h2 class="h2" id="wh-h">Right-click him. <span class="am">Twelve shortcuts.</span></h2>
+      <p class="lead" style="margin-top:16px">Round glass buttons fan out over his head. Hover one to see what it does.</p>
+      <p class="wtext" id="wtext" aria-live="polite" style="color:var(--soft);font-weight:300;margin-top:18px">Talk, music, today's plan, tricks, games, focus mode, fetch, holo-scan, portals, the hoverboard, your daily recap and settings.</p>
+    </div>
+    <div class="wheelbox rv" id="wheelbox" style="--d:.1s"><img class="k kyro-img" src="/img/kyro/point.webp" alt="Kyro with his quick-action wheel open above him" width="240" height="384"><span class="lbl" id="wlbl"></span></div>
+  </div>
+</section>
+
+<section class="sec" id="modes" aria-labelledby="md-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="kicker">Two modes</div><h2 class="h2" id="md-h">Same Kyro. <span class="cy">Your call on the volume.</span></h2></div>
+    <div class="modes">
+      <article class="panel rv"><span class="chip c"><i></i>Professional</span><h3>Work mode</h3><p>Short and direct. He leads with the answer or the numbers and ends with the next step. No jokes, no exclamation marks.</p><div class="bubble"><b>KYRO</b>Morning. Three meetings today, first at 9:30.</div></article>
+      <article class="panel rv" style="--d:.06s"><span class="chip"><i></i>Fun</span><h3>The full Kyro</h3><p>Cheeky, chatty and warm. Banter and the odd one-liner, but facts, amounts, dates and warnings are always stated plainly.</p><div class="bubble"><b>KYRO</b>Done and dusted. Invoice is sitting in your Drafts, looking very official.</div></article>
+    </div>
+    <p class="rv muted" style="margin-top:18px;font-size:15px">Whatever the mode, emails and messages you send as yourself stay professional and in your own style, never his.</p>
+  </div>
+</section>
+
+<section class="sec" id="moods" aria-labelledby="mo-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="kicker">Mood of the day</div><h2 class="h2" id="mo-h">He has good days. <span class="am">Like you.</span></h2><p class="lead">His mood colours how he talks, never the facts or how carefully he works.</p></div>
+    <div class="moods">
+      <div class="panel rv"><img src="/img/kyro/wave.webp" alt="" loading="lazy" width="240" height="384"><b>Cheerful</b><span>His usual self</span></div>
+      <div class="panel rv" style="--d:.04s"><img src="/img/kyro/yawn.webp" alt="" loading="lazy" width="240" height="384"><b>Sleepy</b><span>Early or late: softer, fewer words</span></div>
+      <div class="panel rv" style="--d:.08s"><img src="/img/kyro/thumbs_up.webp" alt="" loading="lazy" width="240" height="384"><b>Cheeky</b><span>Fridays, or after a win</span></div>
+      <div class="panel rv" style="--d:.12s"><img src="/img/kyro/cheer.webp" alt="" loading="lazy" width="240" height="384"><b>Proud</b><span>You just got a big job done</span></div>
+      <div class="panel rv" style="--d:.16s"><img src="/img/kyro/shrug.webp" alt="" loading="lazy" width="240" height="384"><b>Bored</b><span>You've been away a while</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="likes" aria-labelledby="lk-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center rv"><div class="kicker">What makes him tick</div><h2 class="h2" id="lk-h">Loves, hates and <span class="glow">catchphrases.</span></h2></div>
+    <div class="lh">
+      <div class="panel love rv"><span class="kicker c" style="color:var(--amber)">Loves</span><ul><li>A clean inbox</li><li>You finishing a big task</li><li>Good music while you work</li><li>Being asked for help</li><li>Portals</li></ul></div>
+      <div class="panel hate rv" style="--d:.06s"><span class="kicker c">Hates</span><ul><li>Being dragged by his hood</li><li>40 open tabs</li><li>"Error 503"</li><li>Load-shedding</li><li>Being ignored for three days</li></ul></div>
+    </div>
+    <div class="quotes rv"><span>"On it, boss."</span><span>"Leave it with me."</span><span>"Easy."</span><span>"Done and dusted."</span><span>"Right, what are we breaking today?"</span></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Next">
+  <div class="wrap"><div class="band panel br rv">
+    <div><div class="kicker">Next</div><h2 class="h2">Now watch him <span class="glow">go live.</span></h2><p class="lead" style="margin-top:12px">Seventeen moves on your real desktop, from hoverboards to holo mail.</p></div>
+    <div class="acts"><a class="btn pri" href="/live">Kyro Live <span aria-hidden="true">&rarr;</span></a></div>
+  </div></div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div class="about"><a class="brand" href="/" aria-label="Kyro by Apex.OS, home"><span class="co"><b>Apex</b>.OS</span><span class="word">KYRO</span></a>
+      <p>Kyro is a private AI companion that lives on your own PC. Designed and built by Apex.OS in Durban, South Africa.</p></div>
+    <div><h4>Kyro</h4><ul><li><a href="/kyro">Meet Kyro</a></li><li><a href="/kyro#moves">His moves</a></li><li><a href="/live">Kyro Live</a></li><li><a href="/abilities">Abilities</a></li></ul></div>
+    <div><h4>Trust</h4><ul><li><a href="/#privacy">How your data stays yours</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/#faq">Questions</a></li></ul></div>
+    <div><h4>Apex.OS</h4><ul><li><a href="/creator">The creator</a></li><li><a href="/creator#story">The story</a></li><li><a href="/creator#contact">Get in touch</a></li></ul></div>
+  </div>
+  <div class="legal"><span>&copy; 2026 Apex.OS &middot; Kyro is a product of Apex.OS</span><span>Built for one owner &middot; Durban</span></div>
+</div></footer>
+<script src="/kyro.js?v=20261208"></script>
+<script>
+(() => {
+  const { $, $$, reduce } = window.KYRO;
+  const showCore = window.KYRO.cores.find((c, i) => $$(".core[data-core]")[i] && $$(".core[data-core]")[i].id === "showcore");
+  // name, frames, fps, what he says, description, how to trigger, core state, movement
+  const MOVES = [
+    ["Idle", "idle_1,idle_2,idle_3,idle_2", 2.5, "Standing by, boss.", "He breathes, blinks and sways his hair while he waits for you.", "Just leave him be", "idle"],
+    ["Wave", "wave", 1, "Howzit!", "His hello when you come back, or when you call his name.", "Say \"Hey Kyro\"", "speaking"],
+    ["Walk", "walk_1,walk_2,walk_3,walk_4,walk_5,walk_6,walk_7,walk_8", 10, "Just stretching my legs.", "He strolls along your taskbar, leaving glowing amber footprints.", "He wanders on his own", "idle", "walk"],
+    ["Run", "run_1,run_2,run_3,run_4,run_5,run_6", 12, "Coming, coming!", "When you need him on the other side of the screen, he runs.", "Call him from across the screen", "thinking", "run"],
+    ["Jump", "jump_crouch,jump_up,jump_tuck,jump_fall,jump_land,idle_1", 6, "Rooftop time.", "A crouch, a leap, a tuck and a squashy landing, from the taskbar to a window top.", "He jumps between windows", "speaking", "jump"],
+    ["Perch", "sit_swing1,sit_swing2", 2.5, "Nice view from up here.", "He sits on a window's edge and swings his legs.", "He climbs up on his own", "idle"],
+    ["Think", "sit_think", 1, "Hmm, let me think&hellip;", "Hand on his chin while the brain works on your question.", "Ask him something tricky", "thinking"],
+    ["Work", "typing", 1, "Leave it with me.", "A holographic keyboard comes out for longer jobs.", "Give him a job", "thinking"],
+    ["Search", "magnifier", 1, "Found it.", "The magnifying glass comes out when he digs through mail, files or the web.", "Ask him to find something", "thinking"],
+    ["Portal", "portal_in1,portal_in2,portal_in3,portal_out1,portal_out2,portal_out3,idle_1", 5, "Back in a flash.", "He drops through an amber ring and pops out somewhere else.", "Wheel → Portal", "listening"],
+    ["Groove", "music_1,music_2", 3, "This one's a banger.", "When music plays, he bops along. Turn on the light show and the screen edges pulse to the beat.", "Play some music", "speaking"],
+    ["Cheer", "cheer,thumbs_up", 1.4, "Done and dusted!", "Fists up when you finish something big.", "Finish a task", "speaking"],
+    ["Peek", "peek", 1, "Boo.", "Hide and seek: he hides behind a window and peeks out.", "\"Let's play hide and seek\"", "idle"],
+    ["Dangle", "dangle_1,dangle_2", 3, "Put me down, boss!", "Picked up by his hood. He's not a fan.", "Drag him", "listening"],
+    ["Read", "letter", 1, "You've got mail.", "Important email arrives as a holo envelope; he opens it and reads you the gist.", "An urgent email arrives", "speaking"],
+    ["Sleep", "yawn,sleep_1,sleep_2,sleep_1,sleep_2", 1, "Zzz&hellip;", "A big yawn, then he curls up and naps until you need him.", "Leave the PC for a while", "idle"],
+  ];
+  const list = $("#mlist"), desc = $("#mdesc"), actor = $("#actor"), aimg = $("#actorimg"), say = $("#showsaytext"), hud = $("#showhud");
+  MOVES.forEach((m, i) => {
+    const b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-pressed", "false");
+    b.innerHTML = `<img src="/img/kyro/${m[1].split(",")[0]}.webp" alt="" loading="lazy">${m[0]}`;
+    b.addEventListener("click", () => { stopTour(); play(i); });
+    list.appendChild(b);
+    m[1].split(",").forEach(n => { const im = new Image(); im.src = `/img/kyro/${n}.webp`; });
+  });
+  let timer = null, mv = null;
+  function play(i) {
+    const [name, frames, fps, line, text, how, state, motion] = MOVES[i];
+    $$("button", list).forEach((b, j) => b.setAttribute("aria-pressed", String(i === j)));
+    desc.innerHTML = `<h3>${name}</h3><p>${text}</p><span class="how">How: ${how}</span>`;
+    say.innerHTML = line; hud.textContent = name;
+    if (showCore) showCore.set(state);
+    clearInterval(timer); cancelAnimationFrame(mv); actor.style.transform = ""; actor.classList.remove("flip");
+    const fr = frames.split(","); let k = 0; aimg.src = `/img/kyro/${fr[0]}.webp`;
+    const once = motion === "jump" || name === "Portal" || name === "Sleep";
+    if (fr.length > 1 && !reduce) timer = setInterval(() => {
+      k++; if (k >= fr.length) { if (once) { clearInterval(timer); return; } k = 0; }
+      aimg.src = `/img/kyro/${fr[k]}.webp`;
+      if (motion === "jump") actor.style.transform = `translateY(${[0, -60, -110, -50, 0, 0][k] || 0}px)`;
+    }, 1000 / fps);
+    if ((motion === "walk" || motion === "run") && !reduce) {
+      const sp = motion === "run" ? 140 : 60; let x = 0, d = 1, last = performance.now();
+      const stage = actor.parentElement;
+      const go = t => { const dt = Math.min(.05, (t - last) / 1000); last = t; const lim = stage.clientWidth / 2 - actor.clientWidth / 2 - 10;
+        x += d * sp * dt; if (x > lim) d = -1; if (x < -lim) d = 1; actor.style.transform = `translateX(${x}px)`; actor.classList.toggle("flip", d < 0); mv = requestAnimationFrame(go); };
+      mv = requestAnimationFrame(go);
+    }
+  }
+  // the tour: every move in turn, like the app's "show me your moves"
+  let tourT = null, tourI = 0; const tb = $("#tourbtn"), tp = $("#tourprog");
+  function stopTour() { clearTimeout(tourT); tourT = null; tb.innerHTML = "&#9654; Play the tour"; }
+  function next() { play(tourI); tp.style.width = ((tourI + 1) / MOVES.length * 100) + "%"; tourI++; if (tourI >= MOVES.length) { tourT = setTimeout(() => { stopTour(); play(0); tp.style.width = "0"; }, 3200); return; } tourT = setTimeout(next, 3200); }
+  tb.addEventListener("click", () => { if (tourT) { stopTour(); return; } tourI = 0; tb.innerHTML = "&#10073;&#10073; Stop"; next(); });
+  play(0);
+
+  // the wheel
+  const W = [["Talk", "Opens his chat box so you can type to him.", '<path d="M4 5h16v11H9l-5 4z"/>'],
+    ["Music", "Plays your music or a playlist.", '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>'],
+    ["Today", "What's on today: meetings, reminders and the weather.", '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'],
+    ["Trick", "He shows off one of his tricks.", '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'],
+    ["Game", "Rock, paper, scissors, trivia or hide and seek.", '<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M16 12h.01M18 14h.01"/>'],
+    ["Focus", "A focus session: a cyan shield round your work window and no interruptions.", '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>'],
+    ["Fetch", "Fetches a file or a link for you.", '<path d="M12 3v12M7 10l5 5 5-5M4 20h16"/>'],
+    ["Scan", "A holo-scan of the window you're on, with a quick summary.", '<path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4M4 12h16"/>'],
+    ["Portal", "Opens an amber portal on the taskbar: drop files in, they land in the right folder.", '<ellipse cx="12" cy="12" rx="9" ry="5"/><ellipse cx="12" cy="12" rx="4" ry="2"/>'],
+    ["Board", "He jumps on his hoverboard and follows your mouse.", '<path d="M3 14h18"/><path d="M6 14l1 3M18 14l-1 3"/>'],
+    ["Recap", "Your daily recap card: what you two got done today.", '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>'],
+    ["Settings", "Every switch for Kyro and his live moves.", '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>']];
+  const box = $("#wheelbox"), wt = $("#wtext"), wl = $("#wlbl"), def = wt.textContent;
+  W.forEach(([n, t, svg], i) => {
+    const a = Math.PI * (1.08 + i * (0.84 / (W.length - 1))) , R = 40;
+    const b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-label", n);
+    b.style.left = (50 + Math.cos(a) * R) + "%"; b.style.top = (66 + Math.sin(a) * R) + "%";
+    b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${svg}</svg>`;
+    const on = () => { $$("button", box).forEach(x => x.classList.remove("on")); b.classList.add("on"); wt.textContent = `${n}: ${t}`; wl.textContent = n; };
+    b.addEventListener("mouseenter", on); b.addEventListener("focus", on); b.addEventListener("click", on);
+    box.appendChild(b);
+  });
+  box.addEventListener("mouseleave", () => { $$("button", box).forEach(x => x.classList.remove("on")); wt.textContent = def; wl.textContent = ""; });
+})();
+</script>
+</body>
+</html>
