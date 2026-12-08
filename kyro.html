@@ -209,7 +209,7 @@
       <div class="kicker">Quick-action wheel</div>
       <h2 class="h2" id="wh-h">Right-click him. <span class="am">Twelve shortcuts.</span></h2>
       <p class="lead" style="margin-top:16px">Round glass buttons fan out over his head. Hover one to see what it does.</p>
-      <p class="wtext" id="wtext" aria-live="polite" style="color:var(--soft);font-weight:300;margin-top:18px">Talk, music, today's plan, tricks, games, focus mode, fetch, holo-scan, portals, the hoverboard, your daily recap and settings.</p>
+      <p class="wtext" id="wtext" aria-live="polite" style="color:var(--soft);font-weight:300;margin-top:18px">Talk, music, today's plan, games, focus mode, holo-scan, portals, the hoverboard, your daily recap and settings.</p>
     </div>
     <div class="wheelbox rv" id="wheelbox" style="--d:.1s"><img class="k kyro-img" src="/img/kyro/point.webp" alt="Kyro with his quick-action wheel open above him" width="240" height="384"><span class="lbl" id="wlbl"></span></div>
   </div>
@@ -333,13 +333,11 @@
   const W = [["Talk", "Opens his chat box so you can type to him.", '<path d="M4 5h16v11H9l-5 4z"/>'],
     ["Music", "Plays your music or a playlist.", '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>'],
     ["Today", "What's on today: meetings, reminders and the weather.", '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'],
-    ["Trick", "He shows off one of his tricks.", '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'],
     ["Game", "Rock, paper, scissors, trivia or hide and seek.", '<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M16 12h.01M18 14h.01"/>'],
     ["Focus", "A focus session: a cyan shield round your work window and no interruptions.", '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>'],
-    ["Fetch", "Fetches a file or a link for you.", '<path d="M12 3v12M7 10l5 5 5-5M4 20h16"/>'],
     ["Scan", "A holo-scan of the window you're on, with a quick summary.", '<path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4M4 12h16"/>'],
-    ["Portal", "Opens an amber portal on the taskbar: drop files in, they land in the right folder.", '<ellipse cx="12" cy="12" rx="9" ry="5"/><ellipse cx="12" cy="12" rx="4" ry="2"/>'],
-    ["Board", "He jumps on his hoverboard and follows your mouse.", '<path d="M3 14h18"/><path d="M6 14l1 3M18 14l-1 3"/>'],
+    ["Portal", "Opens an amber portal: drop files in and, once you say yes, they go to your phone on Telegram (or into a folder you pick).", '<ellipse cx="12" cy="12" rx="9" ry="5"/><ellipse cx="12" cy="12" rx="4" ry="2"/>'],
+    ["Board", "He has his own hoverboard and flies round your screens by himself. This starts a ride now.", '<path d="M3 14h18"/><path d="M6 14l1 3M18 14l-1 3"/>'],
     ["Recap", "Your daily recap card: what you two got done today.", '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>'],
     ["Settings", "Every switch for Kyro and his live moves.", '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>']];
   const box = $("#wheelbox"), wt = $("#wtext"), wl = $("#wlbl"), def = wt.textContent;
