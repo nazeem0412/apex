@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kyro Live · Arceon</title>
-<meta name="description" content="Kyro Live: seventeen things Kyro does on your real desktop, from throwing him across your screens to holo mail, focus shields, hoverboards and a daily recap card.">
+<meta name="description" content="Kyro Live: twenty-six things Kyro does on your real desktop, from throwing him across your screens to holo mail, focus shields, hoverboards and a daily recap card.">
 <meta name="author" content="Nazeem Mohamed">
 <meta name="google-site-verification" content="1N6a6pXKOEnvZiHcJRfrwycGcZPy123isndamWPTtgw" />
 <link rel="canonical" href="https://arceon-kyro.vercel.app/live">
@@ -14,14 +14,14 @@
 <meta property="og:site_name" content="Kyro by Arceon">
 <meta property="og:url" content="https://arceon-kyro.vercel.app/live">
 <meta property="og:title" content="Kyro Live · Arceon">
-<meta property="og:description" content="Kyro Live: seventeen things Kyro does on your real desktop, from throwing him across your screens to holo mail, focus shields, hoverboards and a daily recap card.">
+<meta property="og:description" content="Kyro Live: twenty-six things Kyro does on your real desktop, from throwing him across your screens to holo mail, focus shields, hoverboards and a daily recap card.">
 <meta property="og:image" content="https://arceon-kyro.vercel.app/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Kyro standing in front of his energy core, under the words Arceon presents Kyro">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kyro Live · Arceon">
-<meta name="twitter:description" content="Kyro Live: seventeen things Kyro does on your real desktop, from throwing him across your screens to holo mail, focus shields, hoverboards and a daily recap card.">
+<meta name="twitter:description" content="Kyro Live: twenty-six things Kyro does on your real desktop, from throwing him across your screens to holo mail, focus shields, hoverboards and a daily recap card.">
 <meta name="twitter:image" content="https://arceon-kyro.vercel.app/og.jpg">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -114,6 +114,40 @@
 @keyframes flash { 0%, 40%, 100% { opacity: 0; } 42% { opacity: .85; } 50% { opacity: 0; } }
 .ft .s-bomb .k { left: 78%; }
 
+/* Wave 4 · Alive (2026-12-11) */
+.ft .scene .n { position: absolute; bottom: 10px; height: 82%; width: auto; aspect-ratio: 240 / 384; }
+.s-climb .wall { position: absolute; left: 50%; top: 18%; bottom: 0; width: 46%; border: 1px solid rgba(63, 216, 255, .45); border-bottom: 0; border-radius: 8px 8px 0 0; background: rgba(18, 34, 62, .45); }
+.ft .s-climb .k { left: 40%; height: 66%; animation: climb 4.6s ease-in-out infinite; }
+@keyframes climb { 0%, 12% { transform: translate(-50%, 0); } 55%, 70% { transform: translate(-50%, -22%); } 100% { transform: translate(-50%, 0); } }
+.s-terrain .app { position: absolute; inset: 8% 6% 0; border: 1px solid var(--line); border-radius: 8px 8px 0 0; background: rgba(12, 18, 30, .7); }
+.s-terrain .bar { position: absolute; left: 6%; right: 6%; top: 52%; height: 9px; background: linear-gradient(90deg, rgba(63, 216, 255, .25), rgba(255, 159, 28, .25)); box-shadow: 0 0 12px rgba(63, 216, 255, .35); }
+.ft .s-terrain .k { bottom: 48%; height: 40%; animation: dodge 5s ease-in-out infinite; }
+.s-terrain .ptr { position: absolute; top: 30%; width: 16px; height: 22px; background: no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 22'%3E%3Cpath d='M1 1v17l4.5-4.2 3 6.7 2.6-1.2-3-6.6H14z' fill='%23fff' stroke='%23000' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E"); animation: ptr 5s ease-in-out infinite; }
+@keyframes dodge { 0%, 40% { left: 50%; } 55%, 85% { left: 26%; } 100% { left: 50%; } }
+@keyframes ptr { 0% { left: 90%; opacity: 0; } 15% { opacity: 1; } 45%, 85% { left: 54%; opacity: 1; } 100% { left: 90%; opacity: 0; } }
+.s-hobby .k { opacity: 0; animation: cyc 8s infinite; }
+.s-hobby .k:nth-child(2) { animation-delay: 2s; } .s-hobby .k:nth-child(3) { animation-delay: 4s; } .s-hobby .k:nth-child(4) { animation-delay: 6s; }
+@keyframes cyc { 0% { opacity: 0; } 4%, 23% { opacity: 1; } 27%, 100% { opacity: 0; } }
+.s-think .tb, .s-moment .tb { position: absolute; top: 9%; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 6px 11px; border-radius: 10px; border: 1px solid var(--amber); background: rgba(12, 14, 20, .9); color: #ffe9d2; font: 400 12.5px/1.2 var(--f-mono); }
+.s-think .tb { border-style: dashed; color: var(--soft); }
+.ft .s-think .k { left: 50%; height: 70%; }
+.ft .s-nova .k { left: 62%; } .ft .s-nova .n { left: 18%; animation: fetch 4s ease-in-out infinite; }
+.s-nova .ball { position: absolute; width: 14px; height: 14px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fff4d6, #ffb02e 55%, #ff8a1c); box-shadow: 0 0 12px #ffa21c; animation: toss 4s ease-in-out infinite; }
+@keyframes toss { 0% { left: 58%; top: 40%; } 35% { left: 30%; top: 10%; } 60%, 100% { left: 14%; top: 78%; } }
+@keyframes fetch { 0%, 55% { left: 18%; } 62% { left: 6%; } 85%, 100% { left: 18%; } }
+.ft .s-tricks .k { left: 70%; height: 74%; } .ft .s-tricks .n { left: 24%; animation: flip 2.6s ease-in-out infinite; transform-origin: 50% 80%; }
+@keyframes flip { 0%, 35% { transform: translateY(0) rotate(0); } 55% { transform: translateY(-30%) rotate(-180deg); } 75%, 100% { transform: translateY(0) rotate(-360deg); } }
+.s-tricks .lv { position: absolute; top: 10%; left: 50%; transform: translateX(-50%); font: 500 11px/1 var(--f-mono); letter-spacing: .2em; color: var(--amber); white-space: nowrap; }
+.ft .s-life .k { left: 64%; } .ft .s-life .n { left: 22%; animation: tug 1.2s ease-in-out infinite; }
+@keyframes tug { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-8%); } }
+.ft .s-moment .k { left: 62%; height: 72%; } .ft .s-moment .n { left: 20%; }
+.ft .s-moment .tb { top: 6%; }
+.s-phone .ph { position: absolute; left: 50%; top: 6%; bottom: -12px; width: 34%; transform: translateX(-50%); border: 2px solid #3a4250; border-radius: 22px; background: radial-gradient(70% 50% at 50% 60%, rgba(255, 159, 28, .18), transparent 70%), #0b0e14; }
+.ft .s-phone .k { height: 58%; bottom: 22px; }
+.s-phone .ring { position: absolute; left: 50%; bottom: 16px; width: 26%; height: 14px; transform: translateX(-50%); border-radius: 50%; border: 2px solid var(--amber); box-shadow: 0 0 14px var(--amber); animation: ring 2.4s ease-in-out infinite; }
+@keyframes ring { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .s-climb .k, .s-terrain .k, .s-terrain .ptr, .s-hobby .k, .s-nova .n, .s-nova .ball, .s-tricks .n, .s-life .n, .s-phone .ring { animation: none; } .s-hobby .k:first-child { opacity: 1; } }
+
 .badgegrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
 .bd2 { padding: 16px 18px; display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: center; }
 .bd2 .medal { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font: 500 13px/1 var(--f-mono); color: #ffe0bf; border: 1.5px solid var(--amber); background: radial-gradient(circle, rgba(255, 159, 28, .25), rgba(255, 120, 30, .05)); box-shadow: 0 0 14px rgba(255, 130, 30, .3); }
@@ -172,7 +206,7 @@
   <div class="wrap">
     <div class="kicker">Kyro Live</div>
     <h1 class="h1" id="h">Your desktop. <span class="glow">His playground.</span></h1>
-    <p class="lead">Seventeen things Kyro does on your real screen, built in three waves. Each one has its own switch in Settings, so you decide how lively he gets. Flip the switches below to see what changes.</p>
+    <p class="lead">Twenty-six things Kyro does on your real screen, built in four waves. Each one has its own switch in Settings, so you decide how lively he gets. Flip the switches below to see what changes.</p>
   </div>
 </section>
 
@@ -198,10 +232,11 @@
 <section class="sec" style="padding-top:0" aria-label="The live moves">
   <div class="wrap">
     <div class="tabs" role="tablist" aria-label="Filter by wave">
-      <button type="button" role="tab" aria-selected="true" data-w="all">All <b>17</b></button>
+      <button type="button" role="tab" aria-selected="true" data-w="all">All <b>26</b></button>
       <button type="button" role="tab" aria-selected="false" data-w="1">Wave 1 &middot; Touch <b>5</b></button>
       <button type="button" role="tab" aria-selected="false" data-w="2">Wave 2 &middot; Holo <b>5</b></button>
       <button type="button" role="tab" aria-selected="false" data-w="3">Wave 3 &middot; Show-off <b>7</b></button>
+      <button type="button" role="tab" aria-selected="false" data-w="4">Wave 4 &middot; Alive <b>9</b></button>
     </div>
     <div class="feats" id="feats">
 
@@ -272,6 +307,42 @@
       <article class="ft panel off" data-w="3"><div class="scene s-bomb" aria-hidden="true"><div class="shot"></div><img class="k kyro-img" src="/img/kyro/peek.webp" alt=""><span class="flash"></span></div>
         <div class="body"><span class="wave-tag">Wave 3 &middot; off by default</span><div class="top"><h3>Photobomb</h3><button class="tog" type="button" role="switch" aria-checked="false" aria-label="Photobomb"><i></i></button></div>
         <p>Take a screenshot and he jumps into the corner of it, striking a pose. Off until you switch it on.</p><span class="how">PrtSc or Win+Shift+S</span></div></article>
+
+      <article class="ft panel" data-w="4"><div class="scene s-climb" aria-hidden="true"><span class="wall"></span><img class="k kyro-img" src="/img/kyro/climb_1.webp" alt=""></div>
+        <div class="body"><span class="wave-tag">Wave 4 &middot; Alive</span><div class="top"><h3>Free roaming</h3><button class="tog" type="button" role="switch" aria-checked="true" aria-label="Free roaming"><i></i></button></div>
+        <p>He moves because he wants something: to explore a new window, find company, play or rest. He climbs window sides, hangs from edges and drops, slides down, scales the sides of your screen and goes hand over hand along the top.</p><span class="how">By himself &middot; portals only when there's no other way</span></div></article>
+
+      <article class="ft panel" data-w="4"><div class="scene s-terrain" aria-hidden="true"><span class="app"></span><span class="bar"></span><img class="k kyro-img" src="/img/kyro/idle_2.webp" alt=""><span class="ptr"></span></div>
+        <div class="body"><span class="wave-tag">Wave 4 &middot; Alive</span><div class="top"><h3>Everything is terrain</h3><button class="tog" type="button" role="switch" aria-checked="true" aria-label="Everything is terrain"><i></i></button></div>
+        <p>Not just window tops: he stands on the toolbars, tab strips and status bars inside your apps. Bring your pointer near, or start typing close by, and he steps aside.</p><span class="how">Office, Explorer and most Windows apps</span></div></article>
+
+      <article class="ft panel" data-w="4"><div class="scene s-hobby" aria-hidden="true"><img class="k kyro-img" src="/img/kyro/book_laugh.webp" alt=""><img class="k kyro-img" src="/img/kyro/game_win.webp" alt=""><img class="k kyro-img" src="/img/kyro/juggle_3.webp" alt=""><img class="k kyro-img" src="/img/kyro/doodle_dog.webp" alt=""></div>
+        <div class="body"><span class="wave-tag">Wave 4 &middot; Alive</span><div class="top"><h3>Pocket hobbies</h3><button class="tog" type="button" role="switch" aria-checked="true" aria-label="Pocket hobbies"><i></i></button></div>
+        <p>When nothing's going on he takes out a hobby: a handheld game he wins or rage-quits, a holo book that makes him laugh, doodles in the air, juggling. His mood picks which, and he gets better with practice.</p><span class="how">When he's bored</span></div></article>
+
+      <article class="ft panel" data-w="4"><div class="scene s-think" aria-hidden="true"><span class="tb">Spreadsheet again...</span><img class="k kyro-img" src="/img/kyro/look_up.webp" alt=""></div>
+        <div class="body"><span class="wave-tag">Wave 4 &middot; Alive</span><div class="top"><h3>Curiosity</h3><button class="tog" type="button" role="switch" aria-checked="true" aria-label="Curiosity"><i></i></button></div>
+        <p>When you've been quiet a while he gets curious: wanders over to a new window, has a look round and mutters a thought about it in his bubble.</p><span class="how">Now and then, never while you type</span></div></article>
+
+      <article class="ft panel" data-w="4"><div class="scene s-nova" aria-hidden="true"><img class="n" src="/img/kyro/nova_sit.webp" alt=""><span class="ball"></span><img class="k kyro-img" src="/img/kyro/point.webp" alt=""></div>
+        <div class="body"><span class="wave-tag">Wave 4 &middot; Alive</span><div class="top"><h3>Nova, his dog</h3><button class="tog" type="button" role="switch" aria-checked="true" aria-label="Nova, his dog"><i></i></button></div>
+        <p>His dog lives on the taskbar with him. She follows him, sniffs about, naps next to him, chases your pointer, plays fetch and barks when mail comes in. Click her to pet her; double-click for a belly rub.</p><span class="how">Click Nova &middot; type her name and she comes</span></div></article>
+
+      <article class="ft panel" data-w="4"><div class="scene s-tricks" aria-hidden="true"><span class="lv">LEVEL 4 &middot; BACKFLIP</span><img class="n" src="/img/kyro/nova_jump.webp" alt=""><img class="k kyro-img" src="/img/kyro/point.webp" alt=""></div>
+        <div class="body"><span class="wave-tag">Wave 4 &middot; Alive</span><div class="top"><h3>Nova's tricks</h3><button class="tog" type="button" role="switch" aria-checked="true" aria-label="Nova's tricks"><i></i></button></div>
+        <p>She learns tricks as your friendship with Kyro grows: sit, then spin, then play dead, then a backflip. He shows off each new one, she does them when you ask, and from level 2 she wears a glowing name tag.</p><span class="how">Type "Nova, spin!"</span></div></article>
+
+      <article class="ft panel" data-w="4"><div class="scene s-life" aria-hidden="true"><img class="n" src="/img/kyro/nova_ball.webp" alt=""><img class="k kyro-img" src="/img/kyro/arms_crossed.webp" alt=""></div>
+        <div class="body"><span class="wave-tag">Wave 4 &middot; Alive</span><div class="top"><h3>Their own life</h3><button class="tog" type="button" role="switch" aria-checked="true" aria-label="Their own life"><i></i></button></div>
+        <p>Kyro and Nova live their own lives, picked from both their moods: fetch, chases, arguments over the ball, naps side by side. She steals his game, hides behind him when an error box pops up, and digs about when you empty the Recycle Bin.</p><span class="how">Every few minutes, by themselves</span></div></article>
+
+      <article class="ft panel" data-w="4"><div class="scene s-moment" aria-hidden="true"><span class="tb">Look, Nova! A masterpiece.</span><img class="n" src="/img/kyro/nova_bark.webp" alt=""><img class="k kyro-img" src="/img/kyro/doodle_proud.webp" alt=""></div>
+        <div class="body"><span class="wave-tag">Wave 4 &middot; Alive</span><div class="top"><h3>Improvised moments</h3><button class="tog" type="button" role="switch" aria-checked="true" aria-label="Improvised moments"><i></i></button></div>
+        <p>A few times a day his AI makes up a little scene on the spot from his moves, his hobbies and Nova, so it's never the same twice. It sees the time, his mood and the name of the app you're in. Never your screen.</p><span class="how">Up to 5 a day</span></div></article>
+
+      <article class="ft panel" data-w="4"><div class="scene s-phone" aria-hidden="true"><span class="ph"></span><img class="k kyro-img" src="/img/kyro/wave.webp" alt=""><span class="ring"></span></div>
+        <div class="body"><span class="wave-tag">Wave 4 &middot; Alive</span><div class="top"><h3>Follows you to your phone</h3><button class="tog" type="button" role="switch" aria-checked="true" aria-label="Follows you to your phone"><i></i></button></div>
+        <p>Lock your PC and Kyro and Nova jump through a portal into the phone app. Unlock it and they jump back out onto your desktop. One Kyro, on whichever screen you're using.</p><span class="how">Lock the PC, open the Kyro app</span></div></article>
     </div>
   </div>
 </section>

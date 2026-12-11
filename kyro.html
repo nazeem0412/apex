@@ -56,6 +56,11 @@
 .world div { padding: 22px; }
 .world b { display: block; font: 300 28px/1 var(--f-wide); color: #fff5ea; text-shadow: 0 0 14px rgba(255, 140, 40, .45); margin-bottom: 8px; }
 .world span { color: var(--soft); font-weight: 300; font-size: 15.5px; }
+.nova { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(26px, 5vw, 64px); align-items: center; }
+.nova-pic { position: relative; height: 340px; border-radius: 18px; border: 1px solid var(--line); overflow: hidden; background: radial-gradient(70% 80% at 50% 100%, rgba(255, 130, 30, .16), transparent 70%), linear-gradient(180deg, rgba(18, 34, 62, .35), transparent); }
+.nova-pic img { position: absolute; bottom: 12px; height: 88%; width: auto; }
+.nova-pic .ky { left: 52%; } .nova-pic .nv { left: 14%; }
+@media (max-width: 900px) { .nova { grid-template-columns: 1fr; } }
 @media (max-width: 900px) { .world { grid-template-columns: 1fr 1fr; } }
 
 /* moves showcase */
@@ -205,9 +210,20 @@
     <div class="sec-head rv"><div class="kicker">His world</div><h2 class="h2" id="w-h">Your PC is <span class="cy">home.</span></h2></div>
     <div class="world">
       <div class="panel rv"><b>Street</b><span>The taskbar. He walks it, runs it and naps on it.</span></div>
-      <div class="panel rv" style="--d:.05s"><b>Rooftops</b><span>Window tops. He climbs up, sits on the edge and swings his legs.</span></div>
+      <div class="panel rv" style="--d:.05s"><b>Rooftops</b><span>Window tops, toolbars and tab strips. He climbs up, hangs off the edges and scales the sides of your screen.</span></div>
       <div class="panel rv" style="--d:.1s"><b>Corner shop</b><span>The system tray, where his icon lives when he's out.</span></div>
       <div class="panel rv" style="--d:.15s"><b>Portals</b><span>How he gets around, from screen to screen and back home.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="nova" aria-labelledby="nv-h" style="padding-top:0">
+  <div class="wrap nova">
+    <div class="nova-pic rv" aria-hidden="true"><img src="/img/kyro/nova_sit.webp" alt="" width="240" height="384" class="nv"><img src="/img/kyro/idle_1.webp" alt="" width="240" height="384" class="ky"></div>
+    <div class="rv">
+      <div class="kicker">His dog</div><h2 class="h2" id="nv-h">Meet <span class="am">Nova.</span></h2>
+      <p class="lead" style="margin-top:12px">Kyro doesn't live alone. Nova follows him along the taskbar, sniffs about, naps beside him and chases your pointer when you whip it past. The two of them play fetch, have chases and argue over the ball, and she has a habit of stealing his game.</p>
+      <p class="lead" style="margin-top:12px">She grows with you too: as your friendship with Kyro levels up she learns to sit, spin, play dead and, in the end, do a backflip. Click her to pet her, double-click for a belly rub, or type her name and she comes running.</p>
     </div>
   </div>
 </section>
@@ -283,7 +299,7 @@
   <div class="wrap">
     <div class="sec-head center rv"><div class="kicker">What makes him tick</div><h2 class="h2" id="lk-h">Loves, hates and <span class="glow">catchphrases.</span></h2></div>
     <div class="lh">
-      <div class="panel love rv"><span class="kicker c" style="color:var(--amber)">Loves</span><ul><li>A clean inbox</li><li>You finishing a big task</li><li>Good music while you work</li><li>Being asked for help</li><li>Portals</li></ul></div>
+      <div class="panel love rv"><span class="kicker c" style="color:var(--amber)">Loves</span><ul><li>A clean inbox</li><li>You finishing a big task</li><li>Good music while you work</li><li>Being asked for help</li><li>Portals</li><li>Nova (even when she steals his game)</li></ul></div>
       <div class="panel hate rv" style="--d:.06s"><span class="kicker c">Hates</span><ul><li>Being dragged by his hood</li><li>40 open tabs</li><li>"Error 503"</li><li>Load-shedding</li><li>Being ignored for three days</li></ul></div>
     </div>
     <div class="quotes rv"><span>"On it, boss."</span><span>"Leave it with me."</span><span>"Easy."</span><span>"Done and dusted."</span><span>"Right, what are we breaking today?"</span></div>
@@ -292,7 +308,7 @@
 
 <section class="sec" style="padding-top:0" aria-label="Next">
   <div class="wrap"><div class="band panel br rv">
-    <div><div class="kicker">Next</div><h2 class="h2">Now watch him <span class="glow">go live.</span></h2><p class="lead" style="margin-top:12px">Seventeen moves on your real desktop, from hoverboards to holo mail.</p></div>
+    <div><div class="kicker">Next</div><h2 class="h2">Now watch him <span class="glow">go live.</span></h2><p class="lead" style="margin-top:12px">Twenty-six moves on your real desktop, from hoverboards and holo mail to his dog Nova.</p></div>
     <div class="acts"><a class="btn pri" href="/live">Kyro Live <span aria-hidden="true">&rarr;</span></a></div>
   </div></div>
 </section>
