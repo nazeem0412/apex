@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/kyro.css?v=20261214a">
+<link rel="stylesheet" href="/kyro.css?v=20261214b">
 <style>
 .legal-doc { max-width: 860px; padding-top: calc(130px + env(safe-area-inset-top, 0px)); padding-bottom: 60px; }
 .legal-doc h1 { margin: 14px 0 6px; font: 600 clamp(40px, 6vw, 68px)/1 var(--f-body); letter-spacing: -.02em; }
@@ -46,6 +46,7 @@
 .legal-doc .card p { margin: 0; }
 .legal-doc .note { margin: 0 0 26px; border-color: rgba(255, 159, 28, .4); background: rgba(255, 120, 30, .06); }
 </style>
+<link rel="stylesheet" href="/kyro-story-embed.css?v=20261214b">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -64,7 +65,38 @@
   <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span></button>
 </div></header>
 <main id="main">
-<div class="wrap legal-doc">
+<div class="se">
+<!-- trust -->
+<section id="trust" class="trust">
+  <div class="thead fade"><span class="kick">Trust, in plain words</span><h2>He's yours. <span class="am">So is everything he knows.</span></h2>
+    <p>Kyro was built for one person to trust with their whole life. Here's exactly how he earns it.</p></div>
+  <div class="tgrid">
+    <article class="tc fade"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><h3>He lives on your PC</h3><p>Your memory, documents, sign-in keys and notes are stored on your own computer. Not on a server somewhere.</p></article>
+    <article class="tc fade"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>He asks before he acts</h3><p>He never sends, deletes or archives your email. Calendar changes and anything risky wait for your OK, and most can be undone.</p></article>
+    <article class="tc fade"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg><h3>Never sold. No ads.</h3><p>What he knows about you is never sold, shared, used for advertising or used to train AI models.</p></article>
+    <article class="tc fade"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/></svg><h3>Honest about the cloud</h3><p>When a job needs a cloud AI brain, only that request goes to the AI service doing the work, using your own key.</p></article>
+    <article class="tc fade"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><h3>Mic and camera stay quiet</h3><p>The microphone listens on your PC only for "Hey Kyro". The webcam wakes only in gesture mode, which you start. Nothing is recorded.</p></article>
+    <article class="tc fade"><svg viewBox="0 0 24 24"><path d="M12 3v9"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg><h3>You're always in charge</h3><p>A kill switch, one-tap undo, a password for risky actions, and a dashboard that deletes everything he keeps.</p></article>
+  </div>
+  <p class="tnote fade">This website has no cookies, analytics, ads or tracking. <a href="#policy">Read the full privacy policy &rarr;</a></p>
+</section>
+
+<!-- questions -->
+<section id="faq" class="faq">
+  <div class="thead fade"><span class="kick">Questions</span><h2>Asked and <span class="am">answered.</span></h2></div>
+  <div class="qs fade">
+    <details><summary>Who makes Kyro?</summary><p>Nazeem Mohamed, an independent builder in Durban, South Africa. He designed and built every part of Kyro himself, from the brains to the drawings.</p></details>
+    <details><summary>What does he run on?</summary><p>A Windows PC. He lives on your desktop, and reaches your phone through Telegram and a private phone app.</p></details>
+    <details><summary>Does it cost anything to run?</summary><p>Nothing. He runs on your own PC and on the free tiers of the AI and messaging services he uses. No subscription, no meter ticking.</p></details>
+    <details><summary>What happens when my PC is off?</summary><p>A lightweight standby in your own Google account answers your Telegram messages and sends your reminders on time, then hands everything back the moment you're on.</p></details>
+    <details><summary>Will he get in my way?</summary><p>No. He goes quiet when you're busy, and every live move has its own switch in Settings. You can make him tiny, send him to sleep, or hide him with one click.</p></details>
+    <details><summary>Can I delete what he knows?</summary><p>Yes. His Privacy Dashboard deletes everything he keeps, and you can remove his Google access at any time from your Google account. <a href="#policy">How your data is handled</a>.</p></details>
+    <details><summary>Can I get Kyro on my PC?</summary><p>Kyro is built for one owner at a time. Copies are by invitation only, each locked to a single PC. <a href="/creator#contact">Ask for an invitation</a>.</p></details>
+  </div>
+</section>
+</div>
+
+<div class="wrap legal-doc" id="policy">
   <div class="kicker">Legal</div>
   <h1>Privacy policy</h1>
   <p class="date">Last updated 8 December 2026</p>
@@ -133,11 +165,12 @@
     <div class="about"><a class="brand" href="/" aria-label="Kyro by Arceon, home"><span class="co"><b>Arc</b>eon</span><span class="word">KYRO</span></a>
       <p>Kyro is a private AI companion that lives on your own PC. Designed and built by Arceon in Durban, South Africa.</p></div>
     <div><h4>Kyro</h4><ul><li><a href="/kyro">Meet Kyro</a></li><li><a href="/kyro#moves">His moves</a></li><li><a href="/live">Kyro Live</a></li><li><a href="/abilities">Abilities</a></li></ul></div>
-    <div><h4>Trust</h4><ul><li><a href="/#privacy">How your data stays yours</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/#faq">Questions</a></li></ul></div>
+    <div><h4>Trust</h4><ul><li><a href="/privacy#trust">How your data stays yours</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/privacy#faq">Questions</a></li></ul></div>
     <div><h4>Arceon</h4><ul><li><a href="/creator">The creator</a></li><li><a href="/creator#story">The story</a></li><li><a href="/creator#contact">Get in touch</a></li></ul></div>
   </div>
   <div class="legal"><span>&copy; 2026 Arceon &middot; Kyro is a product of Arceon</span><span>Built for one owner &middot; Durban</span></div>
 </div></footer>
-<script src="/kyro.js?v=20261214a"></script>
+<script src="/kyro.js?v=20261214b"></script>
+<script src="/kyro-story.js?v=20261214b"></script>
 </body>
 </html>

@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/kyro.css?v=20261214a">
+<link rel="stylesheet" href="/kyro.css?v=20261214b">
 <style>
 .filt { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
 .filt button { padding: 11px 18px; border-radius: 10px; border: 1px solid var(--line-2); background: rgba(9, 13, 21, .7); font: 500 12.5px/1 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--soft); transition: .2s; }
@@ -99,6 +99,7 @@ html.held .holo * { animation-play-state: paused !important; }
 .brains span { color: var(--soft); font-weight: 300; font-size: 15px; }
 @media (max-width: 900px) { .brains { grid-template-columns: 1fr 1fr; } }
 </style>
+<link rel="stylesheet" href="/kyro-story-embed.css?v=20261214b">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -125,8 +126,23 @@ html.held .holo * { animation-play-state: paused !important; }
   </div>
 </section>
 
+<div class="se">
+<section class="scene" id="systems" data-scene="systems" data-chap="08|His day job" style="height:640vh"><div class="stage">
+  <div class="pnl tp" data-a="0" data-b="1.02">
+    <div class="kick row">The day job</div>
+    <h2 class="row">Sixteen systems. <span class="am">One mate running them.</span></h2>
+    <p class="row">Under the jokes is a full assistant for your mail, your calendar, your research and your PC. Nothing gets sent, bought or deleted without your yes.</p>
+  </div>
+  <div id="sysN">01<small>OF 16</small></div>
+  <div id="track"></div>
+  <div class="cats" id="cats"><span>Everyday</span><span>Work</span><span>Knowledge</span><span>Control</span></div>
+</div></section>
+</div>
+
+
 <section class="sec" style="padding-top:0" aria-label="The sixteen systems">
   <div class="wrap">
+    <div class="sec-head rv"><div class="kicker">Up close</div><h2 class="h2">Every system, <span class="am">and how it works.</span></h2></div>
     <div class="filt" role="group" aria-label="Filter systems">
       <button type="button" aria-pressed="true" data-c="all">All 16</button>
       <button type="button" aria-pressed="false" data-c="Everyday">Everyday</button>
@@ -155,17 +171,26 @@ html.held .holo * { animation-play-state: paused !important; }
   </div>
 </section>
 
-<section class="sec" style="padding-top:0" aria-labelledby="br-h">
-  <div class="wrap">
-    <div class="sec-head rv"><div class="kicker">Under the hood</div><h2 class="h2" id="br-h">Several brains, <span class="cy">working as one.</span></h2><p class="lead">Kyro picks the right brain for each job, and keeps working when one of them is down.</p></div>
-    <div class="brains">
-      <div class="glass rv"><b>Quick brain</b><span>Instant answers for small talk and quick questions.</span></div>
-      <div class="glass rv" style="--d:.04s"><b>Main brain</b><span>Tools, plans and the bigger jobs.</span></div>
-      <div class="glass rv" style="--d:.08s"><b>Local brain</b><span>Runs on your PC itself, even with no internet.</span></div>
-      <div class="glass rv" style="--d:.12s"><b>His ears</b><span>The "Hey Kyro" wake word and voice detection, all on your PC.</span></div>
-    </div>
+<div class="se">
+<section class="scene" id="core" data-scene="core" data-chap="09|Under the hood" style="height:460vh"><div class="stage">
+  <svg id="wires" aria-hidden="true"><path/><path/><path/><path/><circle id="pkt" r="6"/></svg>
+  <div id="shield"></div>
+  <div id="orb"></div>
+  <div class="node"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><b>Quick brain</b><span>Small talk and quick sums</span></div>
+  <div class="node"><svg viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="M12 12 20 7.5M12 12v9M12 12 4 7.5"/></svg><b>Main brain</b><span>Plans and the big jobs</span></div>
+  <div class="node"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>Local brain</b><span>Runs on your PC, offline</span></div>
+  <div class="node"><svg viewBox="0 0 24 24"><path d="M12 9v6M8 7v10M16 7v10M4 10v4M20 10v4"/></svg><b>His ears</b><span>"Hey Kyro", heard on your PC</span></div>
+  <i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i><i class="spk"></i>
+  <span class="rule">Asks first</span><span class="rule">Kill switch</span><span class="rule">One-tap undo</span><span class="rule">Password for the risky stuff</span>
+  <div class="pnl" data-a=".02" data-b=".62">
+    <div class="kick row">Under the hood</div>
+    <h2 class="row">Several brains. <span class="cy">One mate.</span></h2>
+    <p class="row">Every request goes to the brain that fits it best. Watch where they go.</p>
+    <div class="route row" id="route"><div class="q"><small>YOU</small><span></span></div><div class="via"></div><div class="a"><small>KYRO</small><span></span></div></div>
   </div>
-</section>
+  <div class="beat" data-a=".64" data-b="1.02"><time>Private by design</time><h2>All of it, <span class="am">on your PC.</span></h2><p>Your memory, your documents and your keys stay inside. Nothing is sent, bought or deleted without your yes.</p></div>
+</div></section>
+</div>
 
 <section class="sec" style="padding-top:0" aria-label="Next">
   <div class="wrap"><div class="band panel br rv">
@@ -179,12 +204,13 @@ html.held .holo * { animation-play-state: paused !important; }
     <div class="about"><a class="brand" href="/" aria-label="Kyro by Arceon, home"><span class="co"><b>Arc</b>eon</span><span class="word">KYRO</span></a>
       <p>Kyro is a private AI companion that lives on your own PC. Designed and built by Arceon in Durban, South Africa.</p></div>
     <div><h4>Kyro</h4><ul><li><a href="/kyro">Meet Kyro</a></li><li><a href="/kyro#moves">His moves</a></li><li><a href="/live">Kyro Live</a></li><li><a href="/abilities">Abilities</a></li></ul></div>
-    <div><h4>Trust</h4><ul><li><a href="/#privacy">How your data stays yours</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/#faq">Questions</a></li></ul></div>
+    <div><h4>Trust</h4><ul><li><a href="/privacy#trust">How your data stays yours</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/privacy#faq">Questions</a></li></ul></div>
     <div><h4>Arceon</h4><ul><li><a href="/creator">The creator</a></li><li><a href="/creator#story">The story</a></li><li><a href="/creator#contact">Get in touch</a></li></ul></div>
   </div>
   <div class="legal"><span>&copy; 2026 Arceon &middot; Kyro is a product of Arceon</span><span>Built for one owner &middot; Durban</span></div>
 </div></footer>
-<script src="/kyro.js?v=20261214a"></script>
+<script src="/kyro.js?v=20261214b"></script>
+<script src="/kyro-story.js?v=20261214b"></script>
 <script>
 (() => {
   const { $$ } = window.KYRO;

@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/kyro.css?v=20261214a">
+<link rel="stylesheet" href="/kyro.css?v=20261214b">
 <style>
 .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
 .tabs button { padding: 11px 18px; border-radius: 10px; border: 1px solid var(--line-2); background: rgba(9, 13, 21, .7); font: 500 12.5px/1 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--soft); transition: .2s; }
@@ -183,7 +183,8 @@
 .ft .try:hover, .ft .try:focus-visible { border-color: var(--cyan); box-shadow: 0 0 14px rgba(63, 216, 255, .3); outline: none; }
 .ft.off .try { opacity: .4; }
 </style>
-<link rel="stylesheet" href="/kyro-desk.css?v=20261214a">
+<link rel="stylesheet" href="/kyro-desk.css?v=20261214b">
+<link rel="stylesheet" href="/kyro-story-embed.css?v=20261214b">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -209,6 +210,39 @@
     <p class="lead">Twenty-six things Kyro does on your real screen, built in four waves. Each one has its own switch in Settings, so you decide how lively he gets. Flip the switches below to see what changes.</p>
   </div>
 </section>
+
+<div class="se">
+<section class="scene" id="live" data-scene="live" data-chap="10|Kyro Live" style="height:960vh"><div class="stage">
+  <div class="side" id="liveSide">
+    <div id="liveN">01<small>/ 26</small></div>
+    <div id="liveW">Wave 1 &middot; Touch</div>
+    <h3 id="liveT"></h3>
+    <p id="liveD"></p>
+  </div>
+  <div id="monW">
+    <div id="mon" aria-label="Kyro's moves, playing on a desktop">
+      <div class="mw" id="mw1"></div><div class="mw" id="mw2"></div><div class="mtb"></div>
+      <div class="fx edge" data-fx="edge"></div><div class="fx tool" data-fx="tool"></div><div class="fx frame" data-fx="frame"></div><div class="fx beam" data-fx="beam"></div>
+      <div class="lock fx" data-fx="lock">LOCKED</div><div class="fx ring" data-fx="ring"></div><div class="fx phone" data-fx="phone"></div>
+      <div class="fx prints" data-fx="prints"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="fx clones" data-fx="clones"><img src="/img/kyro/magnifier.webp" alt=""><img src="/img/kyro/typing.webp" alt=""><img src="/img/kyro/point.webp" alt=""></div>
+      <div class="fx bin" data-fx="bin"></div><div class="fx board" data-fx="board"></div>
+      <img class="spr" id="mn" alt=""><img class="spr" id="mk" alt="">
+      <div class="fx env" data-fx="env"></div><div class="fx sign" data-fx="sign">CALL MOM &middot; 17:00</div>
+      <div class="fx files" data-fx="files"><i></i><i></i><i></i></div>
+      <div class="fx hearts" data-fx="hearts"><span>&hearts;</span><span>&hearts;</span><span>&hearts;</span></div>
+      <div class="fx conf" data-fx="conf"><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span></div>
+      <div class="fx badge" data-fx="badge">LV 3<br>Good mates</div>
+      <div class="fx recap" data-fx="recap"><b>TODAY WITH KYRO</b><div><span>Chats</span><span>14</span></div><div><span>Jobs done</span><span>3</span></div><div><span>Focus time</span><span>2 h 10</span></div><div><span>New badge</span><span>Night owl</span></div></div>
+      <div class="fx ball" data-fx="ball"></div>
+      <svg class="fx cur" data-fx="cur" viewBox="0 0 20 24"><path d="M2 2v18l5-5 3.5 7 3-1.5L10 13.5h7z"/></svg>
+      <div class="fx mb" data-fx="mb"></div>
+    </div>
+    <div id="strip"></div>
+  </div>
+</div></section>
+</div>
+
 
 <section class="sec" id="playground" style="padding-top:0" aria-labelledby="pg-h">
   <div class="wrap play">
@@ -382,13 +416,14 @@
     <div class="about"><a class="brand" href="/" aria-label="Kyro by Arceon, home"><span class="co"><b>Arc</b>eon</span><span class="word">KYRO</span></a>
       <p>Kyro is a private AI companion that lives on your own PC. Designed and built by Arceon in Durban, South Africa.</p></div>
     <div><h4>Kyro</h4><ul><li><a href="/kyro">Meet Kyro</a></li><li><a href="/kyro#moves">His moves</a></li><li><a href="/live">Kyro Live</a></li><li><a href="/abilities">Abilities</a></li></ul></div>
-    <div><h4>Trust</h4><ul><li><a href="/#privacy">How your data stays yours</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/#faq">Questions</a></li></ul></div>
+    <div><h4>Trust</h4><ul><li><a href="/privacy#trust">How your data stays yours</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/privacy#faq">Questions</a></li></ul></div>
     <div><h4>Arceon</h4><ul><li><a href="/creator">The creator</a></li><li><a href="/creator#story">The story</a></li><li><a href="/creator#contact">Get in touch</a></li></ul></div>
   </div>
   <div class="legal"><span>&copy; 2026 Arceon &middot; Kyro is a product of Arceon</span><span>Built for one owner &middot; Durban</span></div>
 </div></footer>
-<script src="/kyro.js?v=20261214a"></script>
-<script src="/kyro-desk.js?v=20261214a"></script>
+<script src="/kyro.js?v=20261214b"></script>
+<script src="/kyro-story.js?v=20261214b"></script>
+<script src="/kyro-desk.js?v=20261214b"></script>
 <script>
 (() => {
   const { $, $$ } = window.KYRO;
